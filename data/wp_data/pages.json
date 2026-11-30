@@ -1,0 +1,596 @@
+[
+  {
+    "id": 38,
+    "date": "2026-10-13T12:49:23",
+    "date_gmt": "2026-10-13T12:49:23",
+    "guid": {
+      "rendered": "https://haditechgroup.com/our-courses/"
+    },
+    "modified": "2026-10-13T12:49:23",
+    "modified_gmt": "2026-10-13T12:49:23",
+    "slug": "our-courses",
+    "status": "publish",
+    "type": "page",
+    "link": "https://haditechgroup.com/our-courses/",
+    "title": {
+      "rendered": "Our Courses"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-38",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages/38",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/comments?post=38"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 0,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages/38/revisions"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/media?parent=38"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "date": "2026-10-13T12:47:46",
+    "date_gmt": "2026-10-13T12:47:46",
+    "guid": {
+      "rendered": "https://haditechgroup.com/?page_id=36"
+    },
+    "modified": "2026-10-13T13:29:50",
+    "modified_gmt": "2026-10-13T13:29:50",
+    "slug": "36-2",
+    "status": "publish",
+    "type": "page",
+    "link": "https://haditechgroup.com/36-2/",
+    "title": {
+      "rendered": ""
+    },
+    "content": {
+      "rendered": "\n<style>\n.hc-courses, .hc-courses * { box-sizing:border-box; }\n.hc-courses {\n  font-family:Arial,Helvetica,sans-serif;\n  color:#25364a; background:#f4f7fb; line-height:1.6;\n}\n.hc-courses .hc-hero {\n  background:linear-gradient(125deg,#102b46,#194665);\n  color:#fff; padding:55px 24px; border-radius:12px;\n}\n.hc-courses .hc-inner { width:100%; max-width:1180px; margin:auto; }\n.hc-courses .hc-eyebrow {\n  color:#f0bd58; font-size:12px; font-weight:bold;\n  letter-spacing:2px; text-transform:uppercase;\n}\n.hc-courses h1 {\n  color:#fff; font-size:clamp(32px,5vw,48px);\n  line-height:1.2; margin:12px 0;\n}\n.hc-courses .hc-hero p { color:#e1eaf2; max-width:720px; }\n.hc-courses .hc-btn {\n  display:inline-block; background:#e4ad45; color:#102b46!important;\n  padding:10px 15px; border-radius:6px; font-size:13px;\n  font-weight:bold; text-decoration:none; margin-top:10px;\n}\n.hc-courses .hc-btn:hover { background:#f4c96f; }\n.hc-courses .hc-section { padding:42px 0; }\n.hc-courses .hc-section-title { margin-bottom:24px; }\n.hc-courses .hc-kicker {\n  color:#9a6a1b; font-size:12px; font-weight:bold;\n  letter-spacing:1.5px; text-transform:uppercase;\n}\n.hc-courses h2 {\n  color:#102b46; font-size:clamp(25px,3.5vw,34px);\n  line-height:1.3; margin:7px 0;\n}\n.hc-courses .hc-section-title p { color:#68798b; margin:0; }\n.hc-courses .hc-grid {\n  display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px;\n}\n.hc-courses .hc-card {\n  background:#fff; border:1px solid #e1e8ef; border-radius:10px;\n  padding:18px; display:flex; flex-direction:column;\n  box-shadow:0 3px 12px rgba(16,43,70,.04); min-width:0;\n}\n.hc-courses .hc-card-number {\n  color:#92681f; background:#fff4dc; border-radius:4px;\n  padding:3px 7px; font-size:11px; font-weight:bold;\n  align-self:flex-start; margin-bottom:10px;\n}\n.hc-courses .hc-card h3 {\n  color:#102b46; font-size:15px; line-height:1.55;\n  margin:0 0 12px; flex:1;\n}\n.hc-courses .hc-category {\n  color:#68798b; font-size:12px; margin-bottom:4px;\n}\n.hc-courses .hc-safety { background:#fff; }\n.hc-courses .hc-safety .hc-card { border-top:3px solid #e4ad45; }\n.hc-courses .hc-note {\n  background:#fff; border:1px solid #e1e8ef; border-radius:8px;\n  padding:14px 17px; color:#68798b; font-size:13px; margin-bottom:22px;\n}\n.hc-courses .hc-contact {\n  background:#102b46; color:#fff; padding:35px 24px; border-radius:10px;\n}\n.hc-courses .hc-contact h2 { color:#fff; }\n.hc-courses .hc-contact p { color:#e1eaf2; }\n.hc-courses a:focus { outline:2px solid #e4ad45; outline-offset:3px; }\n@media(max-width:900px) {\n  .hc-courses .hc-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }\n}\n@media(max-width:560px) {\n  .hc-courses .hc-grid { grid-template-columns:1fr; }\n  .hc-courses .hc-hero { padding:35px 20px; }\n  .hc-courses .hc-section { padding:30px 0; }\n}\n</style>\n\n<div class=\"hc-courses\">\n\n  <section class=\"hc-hero\">\n    <div class=\"hc-inner\">\n      <div class=\"hc-eyebrow\">HADITECH PTE LTD · Training Programmes</div>\n      <h1>Build Your Skills.<br>Shape Your Future.</h1>\n      <p>Explore diploma programmes and workplace safety courses. Contact our team for course details, eligibility, availability and enrolment enquiries.</p>\n      <a class=\"hc-btn\" href=\"#hc-diplomas\">Explore Diploma Courses ↓</a>\n      <a class=\"hc-btn\" href=\"#hc-safety\" style=\"margin-left:8px\">Explore Safety Courses ↓</a>\n    </div>\n  </section>\n\n  <section class=\"hc-section\" id=\"hc-diplomas\">\n    <div class=\"hc-inner\">\n      <div class=\"hc-section-title\">\n        <div class=\"hc-kicker\">Academic Programmes</div>\n        <h2>Diploma &amp; Professional Courses</h2>\n        <p>Browse our business, engineering, computing, healthcare, hospitality and management courses.</p>\n      </div>\n\n      <div class=\"hc-grid\">\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 01</span><h3>Higher Diploma in Business Management</h3><div class=\"hc-category\">Business &amp; Management</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Higher%20Diploma%20in%20Business%20Management\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 02</span><h3>Higher Diploma in Care Giving</h3><div class=\"hc-category\">Caregiving</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Higher%20Diploma%20in%20Care%20Giving\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 03</span><h3>Higher Diploma in Civil Engineering</h3><div class=\"hc-category\">Engineering</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Higher%20Diploma%20in%20Civil%20Engineering\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 04</span><h3>Higher Diploma in Computer Science</h3><div class=\"hc-category\">Computing &amp; IT</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Higher%20Diploma%20in%20Computer%20Science\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 05</span><h3>Higher Diploma in Electrical Engineering</h3><div class=\"hc-category\">Engineering</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Higher%20Diploma%20in%20Electrical%20Engineering\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 06</span><h3>Higher Diploma in Facility Management Engineering</h3><div class=\"hc-category\">Facilities Management</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Higher%20Diploma%20in%20Facility%20Management%20Engineering\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 07</span><h3>Higher Diploma in Mechanical and Electrical Engineering</h3><div class=\"hc-category\">Engineering</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Higher%20Diploma%20in%20Mechanical%20and%20Electrical%20Engineering\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 08</span><h3>Higher Diploma in Mechanical Engineering</h3><div class=\"hc-category\">Engineering</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Higher%20Diploma%20in%20Mechanical%20Engineering\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 09</span><h3>Advanced Diploma in Admin and Management</h3><div class=\"hc-category\">Administration</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Advanced%20Diploma%20in%20Admin%20and%20Management\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 10</span><h3>Advanced Diploma in Air Conditioning &amp; Maintenance Service</h3><div class=\"hc-category\">Technical Services</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Advanced%20Diploma%20in%20Air%20Conditioning%20and%20Maintenance%20Service\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 11</span><h3>Advanced Diploma in Caregiving</h3><div class=\"hc-category\">Caregiving</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Advanced%20Diploma%20in%20Caregiving\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 12</span><h3>Advanced Diploma in Computer Science Engineering</h3><div class=\"hc-category\">Computing &amp; IT</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Advanced%20Diploma%20in%20Computer%20Science%20Engineering\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 13</span><h3>Advanced Diploma in Electrical and Electronics Engineering</h3><div class=\"hc-category\">Engineering</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Advanced%20Diploma%20in%20Electrical%20and%20Electronics%20Engineering\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 14</span><h3>Advanced Diploma in Facility Management and M &amp; E Engineering</h3><div class=\"hc-category\">Facilities Management</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Advanced%20Diploma%20in%20Facility%20Management%20and%20M%20and%20E%20Engineering\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 15</span><h3>Advanced Diploma in Health Care Science</h3><div class=\"hc-category\">Healthcare</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Advanced%20Diploma%20in%20Health%20Care%20Science\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 16</span><h3>Advanced Diploma in International Hospitality and Tourism Management</h3><div class=\"hc-category\">Hospitality &amp; Tourism</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Advanced%20Diploma%20in%20International%20Hospitality%20and%20Tourism%20Management\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 17</span><h3>Advanced Diploma in Quantity Surveying</h3><div class=\"hc-category\">Construction</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Advanced%20Diploma%20in%20Quantity%20Surveying\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 18</span><h3>Diploma in Civil Engineering</h3><div class=\"hc-category\">Engineering</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Diploma%20in%20Civil%20Engineering\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 19</span><h3>Diploma in Electrical and Electronics Engineering</h3><div class=\"hc-category\">Engineering</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Diploma%20in%20Electrical%20and%20Electronics%20Engineering\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 20</span><h3>Diploma in Facilities Management</h3><div class=\"hc-category\">Facilities Management</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Diploma%20in%20Facilities%20Management\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 21</span><h3>Postgraduate Diploma in Construction Project Management</h3><div class=\"hc-category\">Project Management</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Postgraduate%20Diploma%20in%20Construction%20Project%20Management\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 22</span><h3>Advanced Diploma in Business Management</h3><div class=\"hc-category\">Business &amp; Management</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Advanced%20Diploma%20in%20Business%20Management\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 23</span><h3>Advanced Diploma in International Hospitality and Service Management</h3><div class=\"hc-category\">Hospitality</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Advanced%20Diploma%20in%20International%20Hospitality%20and%20Service%20Management\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 24</span><h3>Advanced Diploma in Management</h3><div class=\"hc-category\">Management</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Advanced%20Diploma%20in%20Management\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 25</span><h3>Diploma in Business Management</h3><div class=\"hc-category\">Business &amp; Management</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Diploma%20in%20Business%20Management\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 26</span><h3>Diploma in Caregiving</h3><div class=\"hc-category\">Caregiving</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Diploma%20in%20Caregiving\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 27</span><h3>Diploma in Civil Engineering (Construction)</h3><div class=\"hc-category\">Construction</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Diploma%20in%20Civil%20Engineering%20Construction\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 28</span><h3>Diploma in Construction Project Management</h3><div class=\"hc-category\">Project Management</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Diploma%20in%20Construction%20Project%20Management\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 29</span><h3>Diploma in Electrical Engineering</h3><div class=\"hc-category\">Engineering</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Diploma%20in%20Electrical%20Engineering\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 30</span><h3>Diploma in Engineering (Marine)</h3><div class=\"hc-category\">Marine Engineering</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Diploma%20in%20Engineering%20Marine\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 31</span><h3>Higher Diploma in Caregiving</h3><div class=\"hc-category\">Caregiving</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Higher%20Diploma%20in%20Caregiving\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 32</span><h3>Higher Diploma in Civil Engineering (Construction)</h3><div class=\"hc-category\">Construction</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Higher%20Diploma%20in%20Civil%20Engineering%20Construction\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 33</span><h3>Higher Diploma in Construction Project Management</h3><div class=\"hc-category\">Project Management</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Higher%20Diploma%20in%20Construction%20Project%20Management\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 34</span><h3>Higher Diploma in Engineering (Marine)</h3><div class=\"hc-category\">Marine Engineering</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Higher%20Diploma%20in%20Engineering%20Marine\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 35</span><h3>Higher Diploma in Facilities Management and (Mechanical and Electrical) Engineering Services</h3><div class=\"hc-category\">Facilities &amp; Engineering</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Higher%20Diploma%20in%20Facilities%20Management%20and%20Mechanical%20and%20Electrical%20Engineering%20Services\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 36</span><h3>Higher Diploma in Health Care Science</h3><div class=\"hc-category\">Healthcare</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Higher%20Diploma%20in%20Health%20Care%20Science\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 37</span><h3>Higher Diploma in Logistics and Supply Chain Management</h3><div class=\"hc-category\">Logistics</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Higher%20Diploma%20in%20Logistics%20and%20Supply%20Chain%20Management\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 38</span><h3>Higher Diploma in Mechanical and Electrical Engineering (Energy Efficiency and Management)</h3><div class=\"hc-category\">Engineering</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Higher%20Diploma%20in%20Mechanical%20and%20Electrical%20Engineering%20Energy%20Efficiency%20and%20Management\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 39</span><h3>Higher Diploma in Software Systems and Application Development</h3><div class=\"hc-category\">Software &amp; IT</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Higher%20Diploma%20in%20Software%20Systems%20and%20Application%20Development\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 40</span><h3>Postgraduate Diploma in Business Management</h3><div class=\"hc-category\">Business &amp; Management</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Postgraduate%20Diploma%20in%20Business%20Management\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 41</span><h3>Postgraduate Diploma in Management</h3><div class=\"hc-category\">Management</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Postgraduate%20Diploma%20in%20Management\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 42</span><h3>Advanced Diploma in Civil Engineering</h3><div class=\"hc-category\">Engineering</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Advanced%20Diploma%20in%20Civil%20Engineering\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 43</span><h3>Advanced Diploma in Mechanical Engineering</h3><div class=\"hc-category\">Engineering</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Advanced%20Diploma%20in%20Mechanical%20Engineering\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 44</span><h3>Diploma in Computer Engineering</h3><div class=\"hc-category\">Computing &amp; IT</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Diploma%20in%20Computer%20Engineering\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 45</span><h3>Diploma in Hospitality Management</h3><div class=\"hc-category\">Hospitality</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Diploma%20in%20Hospitality%20Management\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 46</span><h3>Diploma in Mechanical and Electrical (M&amp;E) Engineering</h3><div class=\"hc-category\">Engineering</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Diploma%20in%20Mechanical%20and%20Electrical%20M%20and%20E%20Engineering\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">COURSE 47</span><h3>Diploma in Mechanical Engineering</h3><div class=\"hc-category\">Engineering</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Diploma%20in%20Mechanical%20Engineering\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n      </div>\n    </div>\n  </section>\n\n  <section class=\"hc-section hc-safety\" id=\"hc-safety\">\n    <div class=\"hc-inner\">\n      <div class=\"hc-section-title\">\n        <div class=\"hc-kicker\">Workplace Training</div>\n        <h2>MOM Safety Courses</h2>\n        <p>Browse construction, shipyard, equipment-operation and workplace safety training options.</p>\n      </div>\n      <div class=\"hc-note\"><strong>Please note:</strong> Contact HADITECH to confirm course availability, eligibility, prerequisites and current certification requirements.</div>\n\n      <div class=\"hc-grid\">\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 01</span><h3>Apply Workplace Safety and Health in Construction Sites (AWSHCS) – CSOC</h3><div class=\"hc-category\">Construction Safety</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Apply%20Workplace%20Safety%20and%20Health%20in%20Construction%20Sites%20AWSHCS%20CSOC\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 02</span><h3>Apply Workplace Safety and Health in Process Plant (AWSHPP) – OPSOC</h3><div class=\"hc-category\">Process Plant Safety</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Apply%20Workplace%20Safety%20and%20Health%20in%20Process%20Plant%20AWSHPP%20OPSOC\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 03</span><h3>Apply Workplace Safety and Health in Shipyard (General Trade) – SSIC GT</h3><div class=\"hc-category\">Shipyard Safety</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Apply%20Workplace%20Safety%20and%20Health%20in%20Shipyard%20General%20Trade%20SSIC%20GT\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 04</span><h3>Apply Workplace Safety and Health in Metal Work (MSOC)</h3><div class=\"hc-category\">Metalworking Safety</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Apply%20Workplace%20Safety%20and%20Health%20in%20Metal%20Work%20MSOC\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 05</span><h3>Perform Work in Confined Space Operation (PWCSO)</h3><div class=\"hc-category\">Confined Space</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Perform%20Work%20in%20Confined%20Space%20Operation%20PWCSO\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 06</span><h3>Perform Formwork Activities</h3><div class=\"hc-category\">Construction</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Perform%20Formwork%20Activities\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 07</span><h3>Perform Work at Height</h3><div class=\"hc-category\">Work at Height</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Perform%20Work%20at%20Height\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 08</span><h3>Perform Metal Scaffold Erection (Scaffold Erector)</h3><div class=\"hc-category\">Scaffolding</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Perform%20Metal%20Scaffold%20Erection%20Scaffold%20Erector\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 09</span><h3>Perform Rigger and Signalman Tasks</h3><div class=\"hc-category\">Lifting Operations</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Perform%20Rigger%20and%20Signalman%20Tasks\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 10</span><h3>Construction Safety Orientation Course – Recertification</h3><div class=\"hc-category\">Recertification</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Construction%20Safety%20Orientation%20Course%20Recertification\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 11</span><h3>Shipyard Safety Instruction Course for Workers (GT) – Recertification</h3><div class=\"hc-category\">Recertification</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Shipyard%20Safety%20Instruction%20Course%20for%20Workers%20GT%20Recertification\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 12</span><h3>Safety Orientation Course (Metalworking) – Recertification</h3><div class=\"hc-category\">Recertification</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Safety%20Orientation%20Course%20Metalworking%20Recertification\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 13</span><h3>Shipyard Safety Instruction Course for Workers (Hot-Work Trade)</h3><div class=\"hc-category\">Shipyard Safety</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Shipyard%20Safety%20Instruction%20Course%20for%20Workers%20Hot%20Work%20Trade\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 14</span><h3>Shipyard Safety Instruction Course for Workers (Painters Trade)</h3><div class=\"hc-category\">Shipyard Safety</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Shipyard%20Safety%20Instruction%20Course%20for%20Workers%20Painters%20Trade\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 15</span><h3>Supervise Work in Confined Space Operation</h3><div class=\"hc-category\">Confined Space</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Supervise%20Work%20in%20Confined%20Space%20Operation\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 16</span><h3>Supervise Metal Scaffold Erection (Scaffold Supervisor)</h3><div class=\"hc-category\">Scaffolding</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Supervise%20Metal%20Scaffold%20Erection%20Scaffold%20Supervisor\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 17</span><h3>Supervise Workplace Safety and Health for Formwork Construction</h3><div class=\"hc-category\">Construction Safety</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Supervise%20Workplace%20Safety%20and%20Health%20for%20Formwork%20Construction\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 18</span><h3>Supervise Safe Lifting Operations (Lifting Supervisor)</h3><div class=\"hc-category\">Lifting Operations</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Supervise%20Safe%20Lifting%20Operations%20Lifting%20Supervisor\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 19</span><h3>Workplace Safety and Health Management in Construction Industry (BCSS)</h3><div class=\"hc-category\">Construction Management</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Workplace%20Safety%20and%20Health%20Management%20in%20Construction%20Industry%20BCSS\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 20</span><h3>Workplace Safety and Health Management in Chemical, Process, Pharmaceutical Industries and Laboratories (SWSHPP)</h3><div class=\"hc-category\">Industry Safety</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Workplace%20Safety%20and%20Health%20Management%20in%20Chemical%20Process%20Pharmaceutical%20Industries%20and%20Laboratories%20SWSHPP\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 21</span><h3>Manage Work at Height</h3><div class=\"hc-category\">Safety Management</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Manage%20Work%20at%20Height\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 22</span><h3>Operate Forklift (without Class 3 Driving License)</h3><div class=\"hc-category\">Equipment Operation</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Operate%20Forklift%20without%20Class%203%20Driving%20License\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 23</span><h3>Operate Forklift (with Class 3 Driving License)</h3><div class=\"hc-category\">Equipment Operation</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Operate%20Forklift%20with%20Class%203%20Driving%20License\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n        <article class=\"hc-card\"><span class=\"hc-card-number\">SAFETY 24</span><h3>Operate Scissor Lift</h3><div class=\"hc-category\">Equipment Operation</div><a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%2C%20I%20would%20like%20to%20enquire%20about%20Operate%20Scissor%20Lift\" target=\"_blank\" rel=\"noopener\">Enquire on WhatsApp ↗</a></article>\n\n      </div>\n    </div>\n  </section>\n\n  <section class=\"hc-section\">\n    <div class=\"hc-inner\">\n      <div class=\"hc-contact\">\n        <h2>Need Help Choosing a Course?</h2>\n        <p>Contact HADITECH PTE LTD directly on WhatsApp for course information and enrolment enquiries.</p>\n        <a class=\"hc-btn\" href=\"https://wa.me/6597301013?text=Hi%20HADITECH%20PTE%20LTD%2C%20I%20would%20like%20more%20information%20about%20your%20courses.\" target=\"_blank\" rel=\"noopener\">Chat on WhatsApp ↗</a>\n      </div>\n    </div>\n  </section>\n\n</div>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>HADITECH PTE LTD · Training Programmes Build Your Skills.Shape Your Future. Explore diploma programmes and workplace safety courses. Contact our team for course details, eligibility, availability and enrolment enquiries. Explore Diploma Courses ↓ Explore Safety Courses ↓ Academic Programmes Diploma &amp; Professional Courses Browse our business, engineering, computing, healthcare, hospitality and management courses. COURSE 01 [&hellip;]</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-36",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages/36",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/comments?post=36"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 4,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages/36/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 43,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages/36/revisions/43"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/media?parent=36"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "date": "2026-10-10T14:01:38",
+    "date_gmt": "2026-10-10T14:01:38",
+    "guid": {
+      "rendered": "https://haditechgroup.com/contact-us/"
+    },
+    "modified": "2026-10-12T13:20:09",
+    "modified_gmt": "2026-10-12T13:20:09",
+    "slug": "contact-us",
+    "status": "publish",
+    "type": "page",
+    "link": "https://haditechgroup.com/contact-us/",
+    "title": {
+      "rendered": "Contact Us"
+    },
+    "content": {
+      "rendered": "\n<section class=\"haditech-contact\">\n\n<style>\n.haditech-contact {\n  --hc-navy: #10243a;\n  --hc-blue: #174b72;\n  --hc-teal: #16a6a1;\n  --hc-light: #f3f7fa;\n  --hc-text: #526174;\n  font-family: Arial, Helvetica, sans-serif;\n  color: var(--hc-navy);\n  background: #fff;\n  width: 100%;\n  overflow: hidden;\n  box-sizing: border-box;\n}\n\n.haditech-contact *,\n.haditech-contact *::before,\n.haditech-contact *::after {\n  box-sizing: border-box;\n}\n\n.haditech-contact .hc-container {\n  max-width: 1160px;\n  margin: 0 auto;\n  padding: 70px 24px;\n}\n\n/* HERO */\n.haditech-contact .hc-hero {\n  position: relative;\n  isolation: isolate;\n  overflow: hidden;\n  background: linear-gradient(135deg, #10243a, #174b72);\n  padding: 75px 24px;\n  text-align: center;\n}\n\n.haditech-contact .hc-hero::before {\n  content: \"\";\n  position: absolute;\n  z-index: -1;\n  width: 300px;\n  height: 300px;\n  top: -150px;\n  right: -80px;\n  border: 1px solid rgba(255,255,255,.15);\n  border-radius: 50%;\n  box-shadow:\n    0 0 0 35px rgba(255,255,255,.035),\n    0 0 0 70px rgba(255,255,255,.025);\n}\n\n.haditech-contact .hc-hero-inner {\n  max-width: 800px;\n  margin: auto;\n}\n\n.haditech-contact .hc-eyebrow {\n  display: inline-block;\n  color: #5ce0d4;\n  font-size: 12px;\n  font-weight: 700;\n  letter-spacing: 2.5px;\n  text-transform: uppercase;\n  margin-bottom: 19px;\n}\n\n.haditech-contact .hc-hero h1 {\n  color: #fff;\n  font-size: clamp(32px, 5vw, 49px);\n  font-weight: 800;\n  line-height: 1.2;\n  margin: 0 0 18px;\n  letter-spacing: -.8px;\n}\n\n.haditech-contact .hc-hero p {\n  color: #d6e3ee;\n  font-size: 16px;\n  line-height: 1.9;\n  margin: 0 auto;\n  max-width: 700px;\n}\n\n/* MAIN LAYOUT */\n.haditech-contact .hc-main {\n  display: grid;\n  grid-template-columns: 1.15fr .85fr;\n  gap: 35px;\n  align-items: start;\n}\n\n.haditech-contact .hc-form-card {\n  background: #fff;\n  border: 1px solid #e2eaf0;\n  border-radius: 14px;\n  padding: 36px;\n  box-shadow: 0 12px 35px rgba(16,36,58,.045);\n}\n\n.haditech-contact .hc-section-label {\n  display: flex;\n  align-items: center;\n  gap: 11px;\n  color: var(--hc-teal);\n  font-size: 12px;\n  font-weight: 700;\n  letter-spacing: 2px;\n  text-transform: uppercase;\n  margin-bottom: 15px;\n}\n\n.haditech-contact .hc-section-label::before {\n  content: \"\";\n  width: 28px;\n  height: 2px;\n  background: var(--hc-teal);\n  flex-shrink: 0;\n}\n\n.haditech-contact h2 {\n  color: var(--hc-navy);\n  font-size: clamp(25px, 3vw, 32px);\n  line-height: 1.35;\n  margin: 0 0 14px;\n  font-weight: 750;\n}\n\n.haditech-contact .hc-description {\n  color: var(--hc-text);\n  font-size: 14px;\n  line-height: 1.9;\n  margin: 0 0 28px;\n}\n\n/* FORM */\n.haditech-contact .hc-form {\n  display: grid;\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n  gap: 20px;\n}\n\n.haditech-contact .hc-field {\n  display: flex;\n  flex-direction: column;\n  min-width: 0;\n  gap: 9px;\n}\n\n.haditech-contact .hc-full {\n  grid-column: 1 / -1;\n}\n\n.haditech-contact .hc-field label {\n  color: var(--hc-navy);\n  font-size: 13px;\n  font-weight: 700;\n}\n\n.haditech-contact .hc-field input,\n.haditech-contact .hc-field select,\n.haditech-contact .hc-field textarea {\n  width: 100%;\n  max-width: 100%;\n  min-width: 0;\n  border: 1px solid #dce5ec;\n  border-radius: 6px;\n  padding: 13px 14px;\n  background: #fbfcfe;\n  color: var(--hc-navy);\n  font-family: inherit;\n  font-size: 14px;\n  line-height: 1.5;\n  outline: none;\n  box-shadow: none;\n  transition: border-color .2s ease, background .2s ease;\n}\n\n.haditech-contact .hc-field input,\n.haditech-contact .hc-field select {\n  min-height: 48px;\n}\n\n.haditech-contact .hc-field textarea {\n  min-height: 135px;\n  resize: vertical;\n}\n\n.haditech-contact .hc-field input:focus,\n.haditech-contact .hc-field select:focus,\n.haditech-contact .hc-field textarea:focus {\n  border-color: var(--hc-teal);\n  background: #fff;\n}\n\n.haditech-contact .hc-field input::placeholder,\n.haditech-contact .hc-field textarea::placeholder {\n  color: #8996a5;\n}\n\n.haditech-contact .hc-submit {\n  width: 100%;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  gap: 10px;\n  border: none;\n  border-radius: 6px;\n  background: var(--hc-teal);\n  color: #fff;\n  font-size: 14px;\n  font-family: inherit;\n  font-weight: 700;\n  padding: 16px 22px;\n  cursor: pointer;\n  transition: background .2s ease, transform .2s ease;\n}\n\n.haditech-contact .hc-submit:hover {\n  background: #087e7b;\n  transform: translateY(-2px);\n}\n\n.haditech-contact .hc-submit svg {\n  width: 18px;\n  height: 18px;\n  fill: none;\n  stroke: currentColor;\n  stroke-width: 2;\n  stroke-linecap: round;\n  stroke-linejoin: round;\n}\n\n.haditech-contact .hc-note {\n  color: #718096;\n  font-size: 12px;\n  line-height: 1.7;\n  margin: 16px 0 0;\n}\n\n/* CONTACT INFORMATION */\n.haditech-contact .hc-info-card {\n  background: var(--hc-light);\n  padding: 34px 28px;\n  border-radius: 14px;\n}\n\n.haditech-contact .hc-info-card h2 {\n  font-size: 27px;\n}\n\n.haditech-contact .hc-info-intro {\n  color: var(--hc-text);\n  font-size: 14px;\n  line-height: 1.9;\n  margin: 0 0 27px;\n}\n\n.haditech-contact .hc-info-item {\n  display: flex;\n  align-items: flex-start;\n  gap: 15px;\n  padding: 20px 0;\n  border-bottom: 1px solid #dce6ed;\n}\n\n.haditech-contact .hc-info-item:last-of-type {\n  border-bottom: none;\n}\n\n.haditech-contact .hc-info-icon {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  width: 44px;\n  height: 44px;\n  flex-shrink: 0;\n  background: #e0f5f2;\n  color: #087e7b;\n  border-radius: 10px;\n}\n\n.haditech-contact .hc-info-icon svg {\n  width: 22px;\n  height: 22px;\n  fill: none;\n  stroke: currentColor;\n  stroke-width: 1.8;\n  stroke-linecap: round;\n  stroke-linejoin: round;\n}\n\n.haditech-contact .hc-info-item h3 {\n  color: var(--hc-navy);\n  font-size: 15px;\n  margin: 2px 0 7px;\n}\n\n.haditech-contact .hc-info-item p,\n.haditech-contact .hc-info-item a {\n  color: var(--hc-text);\n  font-size: 13px;\n  line-height: 1.8;\n  margin: 0;\n  overflow-wrap: anywhere;\n}\n\n.haditech-contact .hc-info-item a {\n  text-decoration: none;\n}\n\n.haditech-contact .hc-info-item a:hover {\n  color: var(--hc-teal);\n}\n\n.haditech-contact .hc-info-footer {\n  margin-top: 25px;\n  padding: 20px;\n  background: var(--hc-navy);\n  color: #fff;\n  border-radius: 9px;\n}\n\n.haditech-contact .hc-info-footer h3 {\n  color: #5ce0d4;\n  font-size: 16px;\n  margin: 0 0 9px;\n}\n\n.haditech-contact .hc-info-footer p {\n  color: #d6e3ee;\n  font-size: 13px;\n  line-height: 1.8;\n  margin: 0;\n}\n\n/* BOTTOM SECTION */\n.haditech-contact .hc-bottom {\n  background: var(--hc-light);\n  text-align: center;\n}\n\n.haditech-contact .hc-bottom-inner {\n  max-width: 780px;\n  margin: 0 auto;\n}\n\n.haditech-contact .hc-bottom h2 {\n  font-size: clamp(26px, 3.5vw, 35px);\n}\n\n.haditech-contact .hc-bottom p {\n  color: var(--hc-text);\n  font-size: 15px;\n  line-height: 1.9;\n  margin: 0;\n}\n\n@media (max-width: 850px) {\n  .haditech-contact .hc-main {\n    grid-template-columns: 1fr;\n    gap: 25px;\n  }\n\n  .haditech-contact .hc-container {\n    padding: 55px 20px;\n  }\n\n  .haditech-contact .hc-hero {\n    padding: 62px 20px;\n  }\n}\n\n@media (max-width: 520px) {\n  .haditech-contact .hc-container {\n    padding: 42px 16px;\n  }\n\n  .haditech-contact .hc-hero {\n    padding: 50px 17px;\n  }\n\n  .haditech-contact .hc-form-card {\n    padding: 23px 18px;\n  }\n\n  .haditech-contact .hc-info-card {\n    padding: 26px 20px;\n  }\n\n  .haditech-contact .hc-form {\n    grid-template-columns: 1fr;\n    gap: 17px;\n  }\n\n  .haditech-contact .hc-full {\n    grid-column: auto;\n  }\n\n  .haditech-contact .hc-info-card h2 {\n    font-size: 24px;\n  }\n}\n\n@media (prefers-reduced-motion: reduce) {\n  .haditech-contact .hc-submit,\n  .haditech-contact .hc-field input,\n  .haditech-contact .hc-field select,\n  .haditech-contact .hc-field textarea {\n    transition: none;\n  }\n}\n</style>\n\n<!-- HERO -->\n<div class=\"hc-hero\">\n  <div class=\"hc-hero-inner\">\n    <span class=\"hc-eyebrow\">Get In Touch</span>\n    <h1>Contact Haditech Pte Ltd</h1>\n    <p>\n      Have a business challenge or looking for the right digital solution?\n      We welcome the opportunity to understand your requirements and\n      discuss suitable options for your organisation.\n    </p>\n  </div>\n</div>\n\n<!-- CONTACT CONTENT -->\n<div class=\"hc-container\">\n  <div class=\"hc-main\">\n\n    <!-- ENQUIRY FORM -->\n    <div class=\"hc-form-card\">\n      <div class=\"hc-section-label\">Send an Enquiry</div>\n      <h2>Let&#8217;s Discuss Your Business Requirements</h2>\n      <p class=\"hc-description\">\n        Looking for digital marketing, business management consultancy\n        or IT solutions? Get in touch with our team to discuss your\n        objectives and explore suitable options.\n      </p>\n\n      <!--\n        IMPORTANT:\n        This is a visual HTML form.\n        Connect it to Contact Form 7, WPForms, Forminator,\n        or another form handler to receive submissions.\n      -->\n      <form class=\"hc-form\" action=\"#\" method=\"post\">\n\n        <div class=\"hc-field\">\n          <label for=\"hc-name\">Name *</label>\n          <input\n            type=\"text\"\n            id=\"hc-name\"\n            name=\"name\"\n            placeholder=\"Your full name\"\n            autocomplete=\"name\"\n            required>\n        </div>\n\n        <div class=\"hc-field\">\n          <label for=\"hc-company\">Company Name</label>\n          <input\n            type=\"text\"\n            id=\"hc-company\"\n            name=\"company\"\n            placeholder=\"Your company name\"\n            autocomplete=\"organization\">\n        </div>\n\n        <div class=\"hc-field\">\n          <label for=\"hc-email\">Email Address *</label>\n          <input\n            type=\"email\"\n            id=\"hc-email\"\n            name=\"email\"\n            placeholder=\"you@company.com\"\n            autocomplete=\"email\"\n            required>\n        </div>\n\n        <div class=\"hc-field\">\n          <label for=\"hc-phone\">Contact Number</label>\n          <input\n            type=\"tel\"\n            id=\"hc-phone\"\n            name=\"phone\"\n            placeholder=\"Your contact number\"\n            autocomplete=\"tel\">\n        </div>\n\n        <div class=\"hc-field hc-full\">\n          <label for=\"hc-service\">Service of Interest *</label>\n          <select id=\"hc-service\" name=\"service\" required>\n            <option value=\"\" disabled selected>\n              Select a service\n            </option>\n            <option value=\"Digital Marketing &#038; Advertising\">\n              Digital Marketing &amp; Advertising\n            </option>\n            <option value=\"Business Management Consultancy\">\n              Business Management Consultancy\n            </option>\n            <option value=\"IT &#038; Digital Solutions\">\n              IT &amp; Digital Solutions\n            </option>\n            <option value=\"Professional Training\">\n              Professional Training\n            </option>\n            <option value=\"Multiple Services\">\n              Multiple Services\n            </option>\n            <option value=\"Other Enquiry\">\n              Other Enquiry\n            </option>\n          </select>\n        </div>\n\n        <div class=\"hc-field hc-full\">\n          <label for=\"hc-message\">Message *</label>\n          <textarea\n            id=\"hc-message\"\n            name=\"message\"\n            placeholder=\"Tell us about your business requirements...\"\n            required></textarea>\n        </div>\n\n        <div class=\"hc-field hc-full\">\n          <button class=\"hc-submit\" type=\"submit\">\n            Submit Your Enquiry\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n              <path d=\"M5 12h14\"/>\n              <path d=\"m12 5 7 7-7 7\"/>\n            </svg>\n          </button>\n        </div>\n\n      </form>\n\n      <p class=\"hc-note\">\n        By submitting your enquiry through the connected form, you\n        agree that Haditech may use the contact details you provide\n        to respond to your request.\n      </p>\n    </div>\n\n    <!-- COMPANY CONTACT DETAILS -->\n    <aside class=\"hc-info-card\">\n      <div class=\"hc-section-label\">Contact Information</div>\n      <h2>Haditech Pte Ltd</h2>\n      <p class=\"hc-info-intro\">\n        Connect with us to discuss your business objectives, digital\n        requirements and potential solutions.\n      </p>\n\n      <!-- LOCATION -->\n      <div class=\"hc-info-item\">\n        <div class=\"hc-info-icon\">\n          <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n            <path d=\"M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z\"/>\n            <circle cx=\"12\" cy=\"10\" r=\"2.5\"/>\n          </svg>\n        </div>\n        <div>\n          <h3>Location</h3>\n          <p>Singapore</p>\n        </div>\n      </div>\n\n      <!-- EMAIL -->\n      <div class=\"hc-info-item\">\n        <div class=\"hc-info-icon\">\n          <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n            <rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/>\n            <path d=\"m3 7 9 6 9-6\"/>\n          </svg>\n        </div>\n        <div>\n          <h3>Email Address</h3>\n          <!-- Replace with the official company email -->\n          <p>\n            <a href=\"mailto:YOUR-OFFICIAL-EMAIL@example.com\">\n              Insert official company email\n            </a>\n          </p>\n        </div>\n      </div>\n\n      <!-- TELEPHONE -->\n      <div class=\"hc-info-item\">\n        <div class=\"hc-info-icon\">\n          <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n            <path d=\"M22 16.9v3a2 2 0 0 1-2.2 2\n              19.8 19.8 0 0 1-8.6-3.1\n              19.4 19.4 0 0 1-6-6\n              19.8 19.8 0 0 1-3.1-8.7\n              A2 2 0 0 1 4.1 2h3\n              a2 2 0 0 1 2 1.7\n              c.1 1 .4 2 .7 2.9\n              a2 2 0 0 1-.5 2.1L8 10\n              a16 16 0 0 0 6 6l1.3-1.3\n              a2 2 0 0 1 2.1-.5\n              c.9.3 1.9.6 2.9.7\n              a2 2 0 0 1 1.7 2Z\"/>\n          </svg>\n        </div>\n        <div>\n          <h3>Telephone</h3>\n          <!-- Replace with the official business number -->\n          <p>\n            <a href=\"tel:+6500000000\">\n              Insert official business number\n            </a>\n          </p>\n        </div>\n      </div>\n\n      <!-- ADDRESS -->\n      <div class=\"hc-info-item\">\n        <div class=\"hc-info-icon\">\n          <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n            <path d=\"M3 21h18\"/>\n            <path d=\"M5 21V7l7-4 7 4v14\"/>\n            <path d=\"M9 21v-5h6v5\"/>\n            <path d=\"M9 10h.01M15 10h.01\"/>\n          </svg>\n        </div>\n        <div>\n          <h3>Business Address</h3>\n          <p>\n            Insert registered or business address, if applicable.\n          </p>\n        </div>\n      </div>\n\n      <div class=\"hc-info-footer\">\n        <h3>Let&#8217;s Start a Conversation</h3>\n        <p>\n          Share your requirements with us. We will work towards\n          understanding your objectives and identifying appropriate\n          services for your business.\n        </p>\n      </div>\n\n    </aside>\n\n  </div>\n</div>\n\n<!-- BOTTOM MESSAGE -->\n<div class=\"hc-bottom\">\n  <div class=\"hc-container\">\n    <div class=\"hc-bottom-inner\">\n      <div class=\"hc-section-label\" style=\"justify-content:center;\">\n        Your Business, Our Focus\n      </div>\n      <h2>Every Business Has Different Needs</h2>\n      <p>\n        Submit your enquiry through our connected contact form.\n        We will use the contact details provided to respond to\n        your request.\n      </p>\n    </div>\n  </div>\n</div>\n\n</section>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>Get In Touch Contact Haditech Pte Ltd Have a business challenge or looking for the right digital solution? We welcome the opportunity to understand your requirements and discuss suitable options for your organisation. Send an Enquiry Let&#8217;s Discuss Your Business Requirements Looking for digital marketing, business management consultancy or IT solutions? Get in touch with [&hellip;]</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-15",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages/15",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/comments?post=15"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages/15/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 23,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages/15/revisions/23"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/media?parent=15"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "date": "2026-10-10T14:01:20",
+    "date_gmt": "2026-10-10T14:01:20",
+    "guid": {
+      "rendered": "https://haditechgroup.com/industries-solutions/"
+    },
+    "modified": "2026-10-12T13:17:57",
+    "modified_gmt": "2026-10-12T13:17:57",
+    "slug": "industries-solutions",
+    "status": "publish",
+    "type": "page",
+    "link": "https://haditechgroup.com/industries-solutions/",
+    "title": {
+      "rendered": "Industries &#038; Solutions"
+    },
+    "content": {
+      "rendered": "\n<section class=\"haditech-industries\">\n\n  <style>\n    .haditech-industries {\n      --hi-navy: #10243a;\n      --hi-blue: #174b72;\n      --hi-teal: #16a6a1;\n      --hi-light: #f3f7fa;\n      --hi-text: #526174;\n      font-family: Arial, Helvetica, sans-serif;\n      background: #ffffff;\n      color: var(--hi-navy);\n      width: 100%;\n      overflow: hidden;\n      box-sizing: border-box;\n    }\n\n    .haditech-industries *,\n    .haditech-industries *::before,\n    .haditech-industries *::after {\n      box-sizing: border-box;\n    }\n\n    .haditech-industries .hi-container {\n      max-width: 1160px;\n      width: 100%;\n      margin: 0 auto;\n      padding: 75px 24px;\n    }\n\n    /* HERO SECTION */\n    .haditech-industries .hi-hero {\n      position: relative;\n      isolation: isolate;\n      overflow: hidden;\n      background: linear-gradient(135deg, #10243a, #174b72);\n      padding: 80px 24px;\n      text-align: center;\n      color: #ffffff;\n    }\n\n    .haditech-industries .hi-hero::before {\n      content: \"\";\n      position: absolute;\n      z-index: -1;\n      width: 330px;\n      height: 330px;\n      top: -160px;\n      right: -80px;\n      border: 1px solid rgba(255,255,255,.15);\n      border-radius: 50%;\n      box-shadow:\n        0 0 0 35px rgba(255,255,255,.035),\n        0 0 0 75px rgba(255,255,255,.025);\n    }\n\n    .haditech-industries .hi-hero::after {\n      content: \"\";\n      position: absolute;\n      z-index: -1;\n      width: 220px;\n      height: 220px;\n      bottom: -150px;\n      left: -70px;\n      border: 1px solid rgba(92,224,212,.25);\n      border-radius: 50%;\n      box-shadow: 0 0 0 30px rgba(92,224,212,.035);\n    }\n\n    .haditech-industries .hi-hero-inner {\n      max-width: 820px;\n      margin: 0 auto;\n    }\n\n    .haditech-industries .hi-eyebrow {\n      display: inline-block;\n      margin-bottom: 20px;\n      color: #5ce0d4;\n      font-size: 12px;\n      font-weight: 700;\n      letter-spacing: 2.5px;\n      text-transform: uppercase;\n    }\n\n    .haditech-industries .hi-hero h1 {\n      color: #ffffff;\n      font-size: clamp(32px, 5vw, 50px);\n      font-weight: 800;\n      line-height: 1.2;\n      letter-spacing: -1px;\n      margin: 0 0 20px;\n    }\n\n    .haditech-industries .hi-hero p {\n      max-width: 700px;\n      margin: 0 auto;\n      color: #d6e3ee;\n      font-size: 16px;\n      line-height: 1.9;\n    }\n\n    /* SECTION HEADINGS */\n    .haditech-industries .hi-heading {\n      max-width: 740px;\n      text-align: center;\n      margin: 0 auto 45px;\n    }\n\n    .haditech-industries .hi-label {\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      gap: 12px;\n      margin-bottom: 17px;\n      color: var(--hi-teal);\n      font-size: 12px;\n      font-weight: 700;\n      letter-spacing: 2px;\n      text-transform: uppercase;\n    }\n\n    .haditech-industries .hi-label::before,\n    .haditech-industries .hi-label::after {\n      content: \"\";\n      width: 27px;\n      height: 2px;\n      background: var(--hi-teal);\n    }\n\n    .haditech-industries .hi-heading h2 {\n      color: var(--hi-navy);\n      font-size: clamp(27px, 3.5vw, 37px);\n      line-height: 1.3;\n      letter-spacing: -.6px;\n      margin: 0 0 16px;\n      font-weight: 750;\n    }\n\n    .haditech-industries .hi-heading p {\n      color: var(--hi-text);\n      font-size: 15px;\n      line-height: 1.9;\n      margin: 0;\n    }\n\n    /* INDUSTRY CARDS */\n    .haditech-industries .hi-grid {\n      display: grid;\n      grid-template-columns: repeat(2, minmax(0, 1fr));\n      gap: 24px;\n    }\n\n    .haditech-industries .hi-card {\n      position: relative;\n      padding: 32px;\n      background: #ffffff;\n      border: 1px solid #e2eaf0;\n      border-radius: 13px;\n      overflow: hidden;\n      transition:\n        transform .25s ease,\n        box-shadow .25s ease,\n        border-color .25s ease;\n    }\n\n    .haditech-industries .hi-card::after {\n      content: \"\";\n      position: absolute;\n      bottom: 0;\n      left: 0;\n      width: 0;\n      height: 3px;\n      background: var(--hi-teal);\n      transition: width .25s ease;\n    }\n\n    .haditech-industries .hi-card:hover {\n      transform: translateY(-5px);\n      border-color: #b8e6e2;\n      box-shadow: 0 14px 34px rgba(16,36,58,.08);\n    }\n\n    .haditech-industries .hi-card:hover::after {\n      width: 100%;\n    }\n\n    .haditech-industries .hi-card-top {\n      display: flex;\n      align-items: flex-start;\n      justify-content: space-between;\n      gap: 15px;\n      margin-bottom: 23px;\n    }\n\n    .haditech-industries .hi-icon {\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      width: 58px;\n      height: 58px;\n      flex-shrink: 0;\n      background: #e3f8f5;\n      color: #087e7b;\n      border-radius: 12px;\n    }\n\n    .haditech-industries .hi-icon svg {\n      width: 28px;\n      height: 28px;\n      fill: none;\n      stroke: currentColor;\n      stroke-width: 1.7;\n      stroke-linecap: round;\n      stroke-linejoin: round;\n    }\n\n    .haditech-industries .hi-number {\n      color: #e8eef3;\n      font-size: 37px;\n      line-height: 1;\n      font-weight: 800;\n    }\n\n    .haditech-industries .hi-card h3 {\n      color: var(--hi-navy);\n      font-size: 20px;\n      font-weight: 750;\n      line-height: 1.45;\n      margin: 0 0 13px;\n    }\n\n    .haditech-industries .hi-card p {\n      color: var(--hi-text);\n      font-size: 14px;\n      line-height: 1.9;\n      margin: 0;\n    }\n\n    /* APPROACH SECTION */\n    .haditech-industries .hi-approach {\n      background: var(--hi-light);\n    }\n\n    .haditech-industries .hi-approach-grid {\n      display: grid;\n      grid-template-columns: .9fr 1.1fr;\n      align-items: center;\n      gap: 65px;\n    }\n\n    .haditech-industries .hi-approach-copy .hi-label {\n      justify-content: flex-start;\n    }\n\n    .haditech-industries .hi-approach-copy h2 {\n      color: var(--hi-navy);\n      font-size: clamp(28px, 3.5vw, 39px);\n      line-height: 1.3;\n      letter-spacing: -.7px;\n      margin: 0 0 19px;\n    }\n\n    .haditech-industries .hi-approach-copy p {\n      color: var(--hi-text);\n      font-size: 15px;\n      line-height: 1.9;\n      margin: 0 0 15px;\n    }\n\n    .haditech-industries .hi-steps {\n      display: grid;\n      gap: 15px;\n    }\n\n    .haditech-industries .hi-step {\n      display: flex;\n      align-items: flex-start;\n      gap: 17px;\n      padding: 21px;\n      background: #ffffff;\n      border: 1px solid #e3ebf1;\n      border-radius: 10px;\n    }\n\n    .haditech-industries .hi-step-number {\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      flex-shrink: 0;\n      width: 37px;\n      height: 37px;\n      border-radius: 50%;\n      background: var(--hi-navy);\n      color: #ffffff;\n      font-size: 14px;\n      font-weight: 700;\n    }\n\n    .haditech-industries .hi-step h3 {\n      color: var(--hi-navy);\n      font-size: 17px;\n      line-height: 1.4;\n      margin: 1px 0 7px;\n    }\n\n    .haditech-industries .hi-step p {\n      color: var(--hi-text);\n      font-size: 14px;\n      line-height: 1.8;\n      margin: 0;\n    }\n\n    /* CONTACT CTA */\n    .haditech-industries .hi-cta {\n      background: linear-gradient(135deg, #10243a, #174b72);\n      text-align: center;\n      color: #ffffff;\n    }\n\n    .haditech-industries .hi-cta-inner {\n      max-width: 800px;\n      margin: 0 auto;\n    }\n\n    .haditech-industries .hi-cta .hi-label {\n      color: #5ce0d4;\n    }\n\n    .haditech-industries .hi-cta .hi-label::before,\n    .haditech-industries .hi-cta .hi-label::after {\n      background: #5ce0d4;\n    }\n\n    .haditech-industries .hi-cta h2 {\n      color: #ffffff;\n      font-size: clamp(27px, 3.5vw, 37px);\n      line-height: 1.3;\n      margin: 0 0 17px;\n    }\n\n    .haditech-industries .hi-cta p {\n      max-width: 680px;\n      margin: 0 auto 27px;\n      color: #d6e3ee;\n      font-size: 15px;\n      line-height: 1.9;\n    }\n\n    .haditech-industries .hi-button {\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 10px;\n      padding: 15px 26px;\n      background: var(--hi-teal);\n      color: #ffffff !important;\n      text-decoration: none !important;\n      border-radius: 6px;\n      font-size: 14px;\n      font-weight: 700;\n      transition: background .2s ease, transform .2s ease;\n    }\n\n    .haditech-industries .hi-button:hover {\n      background: #087e7b;\n      color: #ffffff !important;\n      transform: translateY(-2px);\n    }\n\n    .haditech-industries .hi-button svg {\n      width: 18px;\n      height: 18px;\n      fill: none;\n      stroke: currentColor;\n      stroke-width: 2;\n      stroke-linecap: round;\n      stroke-linejoin: round;\n    }\n\n    /* RESPONSIVE */\n    @media (max-width: 800px) {\n      .haditech-industries .hi-container {\n        padding: 55px 20px;\n      }\n\n      .haditech-industries .hi-hero {\n        padding: 65px 20px;\n      }\n\n      .haditech-industries .hi-approach-grid {\n        grid-template-columns: 1fr;\n        gap: 32px;\n      }\n\n      .haditech-industries .hi-grid {\n        gap: 18px;\n      }\n\n      .haditech-industries .hi-card {\n        padding: 26px;\n      }\n    }\n\n    @media (max-width: 600px) {\n      .haditech-industries .hi-container {\n        padding: 43px 17px;\n      }\n\n      .haditech-industries .hi-hero {\n        padding: 52px 17px;\n      }\n\n      .haditech-industries .hi-grid {\n        grid-template-columns: 1fr;\n      }\n\n      .haditech-industries .hi-heading {\n        margin-bottom: 32px;\n      }\n\n      .haditech-industries .hi-card h3 {\n        font-size: 19px;\n      }\n\n      .haditech-industries .hi-number {\n        font-size: 31px;\n      }\n\n      .haditech-industries .hi-step {\n        padding: 18px;\n      }\n\n      .haditech-industries .hi-button {\n        width: 100%;\n        max-width: 320px;\n      }\n    }\n\n    @media (prefers-reduced-motion: reduce) {\n      .haditech-industries .hi-card,\n      .haditech-industries .hi-card::after,\n      .haditech-industries .hi-button {\n        transition: none;\n      }\n    }\n  </style>\n\n  <!-- HERO -->\n  <div class=\"hi-hero\">\n    <div class=\"hi-hero-inner\">\n      <span class=\"hi-eyebrow\">Who We Support</span>\n      <h1>Industries &amp; Solutions</h1>\n      <p>\n        Every organisation has different priorities and challenges.\n        Haditech Pte Ltd works towards identifying relevant digital,\n        business and technology solutions that align with your\n        organisation&#8217;s needs and objectives.\n      </p>\n    </div>\n  </div>\n\n  <!-- INDUSTRIES -->\n  <div class=\"hi-container\">\n\n    <div class=\"hi-heading\">\n      <div class=\"hi-label\">Our Focus Areas</div>\n      <h2>Solutions for Different Business Needs</h2>\n      <p>\n        From emerging ventures to established organisations, we take\n        a practical approach to supporting business development,\n        digital visibility and operational efficiency.\n      </p>\n    </div>\n\n    <div class=\"hi-grid\">\n\n      <!-- SMALL & MEDIUM-SIZED BUSINESSES -->\n      <article class=\"hi-card\">\n        <div class=\"hi-card-top\">\n          <div class=\"hi-icon\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n              <rect x=\"3\" y=\"8\" width=\"18\" height=\"12\" rx=\"2\"/>\n              <path d=\"M8 8V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3\"/>\n              <path d=\"M3 13h18\"/>\n              <path d=\"M10 13v2h4v-2\"/>\n            </svg>\n          </div>\n          <span class=\"hi-number\">01</span>\n        </div>\n        <h3>Small &amp; Medium-Sized Businesses</h3>\n        <p>\n          Practical digital and operational solutions that support\n          business development and efficiency. We focus on relevant\n          improvements that align with your goals, priorities and resources.\n        </p>\n      </article>\n\n      <!-- STARTUPS & ENTREPRENEURS -->\n      <article class=\"hi-card\">\n        <div class=\"hi-card-top\">\n          <div class=\"hi-icon\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n              <path d=\"M12 19V9\"/>\n              <path d=\"m7 14 5-5 5 5\"/>\n              <path d=\"M5 21h14\"/>\n              <path d=\"M12 3v2\"/>\n              <path d=\"M5.6 5.6 7 7\"/>\n              <path d=\"M18.4 5.6 17 7\"/>\n            </svg>\n          </div>\n          <span class=\"hi-number\">02</span>\n        </div>\n        <h3>Startups &amp; Entrepreneurs</h3>\n        <p>\n          Digital foundations and business support for organisations\n          establishing their presence in the market, building their\n          brand and exploring growth opportunities.\n        </p>\n      </article>\n\n      <!-- CORPORATE & PROFESSIONAL SERVICES -->\n      <article class=\"hi-card\">\n        <div class=\"hi-card-top\">\n          <div class=\"hi-icon\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n              <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/>\n              <path d=\"M9 21V9h6v12\"/>\n              <path d=\"M7 7h2M15 7h2\"/>\n              <path d=\"M7 11h2M15 11h2\"/>\n            </svg>\n          </div>\n          <span class=\"hi-number\">03</span>\n        </div>\n        <h3>Corporate &amp; Professional Services</h3>\n        <p>\n          Digital marketing and technology solutions aligned with\n          business objectives, helping professional organisations\n          communicate their value and strengthen their digital presence.\n        </p>\n      </article>\n\n      <!-- B2B & TRADING BUSINESSES -->\n      <article class=\"hi-card\">\n        <div class=\"hi-card-top\">\n          <div class=\"hi-icon\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n              <path d=\"M3 9 12 3l9 6\"/>\n              <path d=\"M5 10v10h14V10\"/>\n              <path d=\"M9 20v-6h6v6\"/>\n              <path d=\"M8 10h.01M12 10h.01M16 10h.01\"/>\n            </svg>\n          </div>\n          <span class=\"hi-number\">04</span>\n        </div>\n        <h3>B2B &amp; Trading Businesses</h3>\n        <p>\n          Digital visibility, business website solutions and\n          opportunities to improve business workflows, helping\n          organisations present their offerings to relevant audiences.\n        </p>\n      </article>\n\n    </div>\n  </div>\n\n  <!-- OUR APPROACH -->\n  <div class=\"hi-approach\">\n    <div class=\"hi-container\">\n\n      <div class=\"hi-approach-grid\">\n\n        <div class=\"hi-approach-copy\">\n          <div class=\"hi-label\">Our Approach</div>\n          <h2>A Solution That Fits Your Business</h2>\n          <p>\n            We discuss your objectives, understand your requirements\n            and identify appropriate services based on your needs.\n          </p>\n          <p>\n            Our approach considers your priorities, available resources\n            and business goals to help identify practical next steps.\n          </p>\n        </div>\n\n        <div class=\"hi-steps\">\n\n          <div class=\"hi-step\">\n            <div class=\"hi-step-number\">01</div>\n            <div>\n              <h3>Understand Your Objectives</h3>\n              <p>\n                Discuss your business goals, challenges and priorities\n                to establish a clear understanding of your requirements.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"hi-step\">\n            <div class=\"hi-step-number\">02</div>\n            <div>\n              <h3>Identify Relevant Opportunities</h3>\n              <p>\n                Explore suitable digital, business and technology\n                opportunities based on your requirements.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"hi-step\">\n            <div class=\"hi-step-number\">03</div>\n            <div>\n              <h3>Recommend Appropriate Services</h3>\n              <p>\n                Identify relevant services and practical solutions\n                aligned with your needs, priorities and resources.\n              </p>\n            </div>\n          </div>\n\n        </div>\n      </div>\n    </div>\n  </div>\n\n  <!-- CONTACT CTA -->\n  <div class=\"hi-cta\">\n    <div class=\"hi-container\">\n      <div class=\"hi-cta-inner\">\n\n        <div class=\"hi-label\">Let&#8217;s Connect</div>\n        <h2>Let&#8217;s Explore the Right Solution for Your Business</h2>\n        <p>\n          Tell us about your organisation, your objectives and the\n          challenges you want to address. Contact Haditech Pte Ltd\n          to discuss services suited to your business requirements.\n        </p>\n\n        <!-- Replace #contact with your actual Contact page URL -->\n        <a class=\"hi-button\" href=\"#contact\">\n          Contact Us\n          <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n            <path d=\"M5 12h14\"/>\n            <path d=\"m12 5 7 7-7 7\"/>\n          </svg>\n        </a>\n\n      </div>\n    </div>\n  </div>\n\n</section>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>Who We Support Industries &amp; Solutions Every organisation has different priorities and challenges. Haditech Pte Ltd works towards identifying relevant digital, business and technology solutions that align with your organisation&#8217;s needs and objectives. Our Focus Areas Solutions for Different Business Needs From emerging ventures to established organisations, we take a practical approach to supporting business [&hellip;]</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-14",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages/14",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/comments?post=14"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 2,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages/14/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 24,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages/14/revisions/24"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/media?parent=14"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "date": "2026-10-10T14:00:22",
+    "date_gmt": "2026-10-10T14:00:22",
+    "guid": {
+      "rendered": "https://haditechgroup.com/our-services/"
+    },
+    "modified": "2026-10-12T13:15:47",
+    "modified_gmt": "2026-10-12T13:15:47",
+    "slug": "our-services",
+    "status": "publish",
+    "type": "page",
+    "link": "https://haditechgroup.com/our-services/",
+    "title": {
+      "rendered": "Our Services"
+    },
+    "content": {
+      "rendered": "\n<section class=\"haditech-services\">\n  <style>\n    .haditech-services {\n      --hs-navy: #10243a;\n      --hs-blue: #174b72;\n      --hs-teal: #16a6a1;\n      --hs-light: #f3f7fa;\n      --hs-text: #526174;\n      font-family: Arial, Helvetica, sans-serif;\n      color: var(--hs-navy);\n      background: #ffffff;\n      width: 100%;\n      overflow: hidden;\n      box-sizing: border-box;\n    }\n\n    .haditech-services *,\n    .haditech-services *::before,\n    .haditech-services *::after {\n      box-sizing: border-box;\n    }\n\n    .haditech-services .hs-container {\n      max-width: 1160px;\n      margin: 0 auto;\n      padding: 75px 24px;\n    }\n\n    .haditech-services .hs-hero {\n      position: relative;\n      isolation: isolate;\n      background: linear-gradient(135deg, #10243a, #174b72);\n      padding: 76px 24px;\n      text-align: center;\n      color: #ffffff;\n    }\n\n    .haditech-services .hs-hero::before {\n      content: \"\";\n      position: absolute;\n      z-index: -1;\n      width: 280px;\n      height: 280px;\n      border: 1px solid rgba(255,255,255,.13);\n      border-radius: 50%;\n      top: -140px;\n      right: -65px;\n      box-shadow:\n        0 0 0 35px rgba(255,255,255,.03),\n        0 0 0 70px rgba(255,255,255,.025);\n    }\n\n    .haditech-services .hs-hero-inner {\n      max-width: 850px;\n      margin: 0 auto;\n    }\n\n    .haditech-services .hs-eyebrow {\n      display: inline-block;\n      color: #5ce0d4;\n      font-size: 12px;\n      font-weight: 700;\n      letter-spacing: 2.5px;\n      text-transform: uppercase;\n      margin-bottom: 19px;\n    }\n\n    .haditech-services .hs-hero h1 {\n      color: #ffffff;\n      font-size: clamp(34px, 5vw, 52px);\n      font-weight: 800;\n      line-height: 1.15;\n      letter-spacing: -1px;\n      margin: 0 0 20px;\n    }\n\n    .haditech-services .hs-hero p {\n      max-width: 700px;\n      margin: 0 auto;\n      color: #d5e2ed;\n      font-size: 16px;\n      line-height: 1.9;\n    }\n\n    .haditech-services .hs-label {\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      gap: 12px;\n      color: var(--hs-teal);\n      font-size: 12px;\n      font-weight: 700;\n      letter-spacing: 2px;\n      text-transform: uppercase;\n      margin-bottom: 16px;\n    }\n\n    .haditech-services .hs-label::before,\n    .haditech-services .hs-label::after {\n      content: \"\";\n      width: 28px;\n      height: 2px;\n      background: var(--hs-teal);\n    }\n\n    .haditech-services .hs-heading {\n      max-width: 730px;\n      text-align: center;\n      margin: 0 auto 45px;\n    }\n\n    .haditech-services .hs-heading h2 {\n      color: var(--hs-navy);\n      font-size: clamp(27px, 3.5vw, 38px);\n      line-height: 1.3;\n      letter-spacing: -.6px;\n      margin: 0 0 16px;\n      font-weight: 750;\n    }\n\n    .haditech-services .hs-heading p {\n      color: var(--hs-text);\n      font-size: 15px;\n      line-height: 1.9;\n      margin: 0;\n    }\n\n    .haditech-services .hs-grid {\n      display: grid;\n      grid-template-columns: repeat(2, minmax(0, 1fr));\n      gap: 24px;\n    }\n\n    .haditech-services .hs-card {\n      background: #ffffff;\n      border: 1px solid #e2eaf0;\n      border-radius: 14px;\n      padding: 34px;\n      position: relative;\n      overflow: hidden;\n      transition: transform .25s ease, box-shadow .25s ease,\n                  border-color .25s ease;\n    }\n\n    .haditech-services .hs-card::after {\n      content: \"\";\n      position: absolute;\n      left: 0;\n      bottom: 0;\n      width: 0;\n      height: 3px;\n      background: var(--hs-teal);\n      transition: width .25s ease;\n    }\n\n    .haditech-services .hs-card:hover {\n      transform: translateY(-5px);\n      border-color: #b8e6e2;\n      box-shadow: 0 15px 35px rgba(16,36,58,.08);\n    }\n\n    .haditech-services .hs-card:hover::after {\n      width: 100%;\n    }\n\n    .haditech-services .hs-icon {\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      width: 60px;\n      height: 60px;\n      background: #e3f8f5;\n      color: #087e7b;\n      border-radius: 13px;\n      margin-bottom: 25px;\n    }\n\n    .haditech-services .hs-icon svg {\n      width: 29px;\n      height: 29px;\n      fill: none;\n      stroke: currentColor;\n      stroke-width: 1.7;\n      stroke-linecap: round;\n      stroke-linejoin: round;\n    }\n\n    .haditech-services .hs-number {\n      position: absolute;\n      top: 31px;\n      right: 31px;\n      color: #e8eef3;\n      font-size: 38px;\n      font-weight: 800;\n      line-height: 1;\n    }\n\n    .haditech-services .hs-card h3 {\n      color: var(--hs-navy);\n      font-size: 21px;\n      line-height: 1.45;\n      margin: 0 0 14px;\n      font-weight: 750;\n    }\n\n    .haditech-services .hs-card p {\n      color: var(--hs-text);\n      font-size: 14px;\n      line-height: 1.9;\n      margin: 0;\n    }\n\n    .haditech-services .hs-cta {\n      background: var(--hs-light);\n      text-align: center;\n    }\n\n    .haditech-services .hs-cta-inner {\n      max-width: 790px;\n      margin: 0 auto;\n    }\n\n    .haditech-services .hs-cta h2 {\n      color: var(--hs-navy);\n      font-size: clamp(27px, 3.5vw, 36px);\n      line-height: 1.3;\n      margin: 0 0 17px;\n    }\n\n    .haditech-services .hs-cta p {\n      color: var(--hs-text);\n      font-size: 15px;\n      line-height: 1.9;\n      margin: 0 0 28px;\n    }\n\n    .haditech-services .hs-button {\n      display: inline-flex;\n      justify-content: center;\n      align-items: center;\n      gap: 10px;\n      background: var(--hs-teal);\n      color: #ffffff !important;\n      text-decoration: none !important;\n      font-size: 14px;\n      font-weight: 700;\n      padding: 16px 27px;\n      border-radius: 6px;\n      transition: background .2s ease, transform .2s ease;\n    }\n\n    .haditech-services .hs-button:hover {\n      background: #087e7b;\n      color: #ffffff !important;\n      transform: translateY(-2px);\n    }\n\n    .haditech-services .hs-button svg {\n      width: 18px;\n      height: 18px;\n      fill: none;\n      stroke: currentColor;\n      stroke-width: 2;\n      stroke-linecap: round;\n      stroke-linejoin: round;\n    }\n\n    @media (max-width: 760px) {\n      .haditech-services .hs-container {\n        padding: 55px 20px;\n      }\n\n      .haditech-services .hs-hero {\n        padding: 62px 20px;\n      }\n\n      .haditech-services .hs-grid {\n        grid-template-columns: 1fr;\n        gap: 18px;\n      }\n\n      .haditech-services .hs-card {\n        padding: 28px;\n      }\n\n      .haditech-services .hs-heading {\n        margin-bottom: 32px;\n      }\n    }\n\n    @media (max-width: 420px) {\n      .haditech-services .hs-container {\n        padding: 42px 16px;\n      }\n\n      .haditech-services .hs-hero {\n        padding: 50px 17px;\n      }\n\n      .haditech-services .hs-card {\n        padding: 23px;\n      }\n\n      .haditech-services .hs-number {\n        top: 25px;\n        right: 23px;\n        font-size: 30px;\n      }\n\n      .haditech-services .hs-card h3 {\n        font-size: 19px;\n      }\n\n      .haditech-services .hs-button {\n        width: 100%;\n        padding: 15px 18px;\n      }\n    }\n\n    @media (prefers-reduced-motion: reduce) {\n      .haditech-services .hs-card,\n      .haditech-services .hs-card::after,\n      .haditech-services .hs-button {\n        transition: none;\n      }\n    }\n  </style>\n\n  <!-- PAGE HEADER -->\n  <div class=\"hs-hero\">\n    <div class=\"hs-hero-inner\">\n      <span class=\"hs-eyebrow\">What We Do</span>\n      <h1>Our Services</h1>\n      <p>\n        Practical business, digital and technology solutions designed\n        around your organisation&#8217;s goals. Haditech Pte Ltd supports\n        businesses in strengthening their digital presence, improving\n        operations and exploring new opportunities.\n      </p>\n    </div>\n  </div>\n\n  <!-- SERVICES GRID -->\n  <div class=\"hs-container\">\n    <div class=\"hs-heading\">\n      <div class=\"hs-label\">Our Expertise</div>\n      <h2>Solutions to Support Your Business Growth</h2>\n      <p>\n        We take a business-focused approach to identifying relevant\n        services that align with your requirements, priorities and resources.\n      </p>\n    </div>\n\n    <div class=\"hs-grid\">\n\n      <!-- SERVICE 1 -->\n      <article class=\"hs-card\">\n        <span class=\"hs-number\">01</span>\n        <div class=\"hs-icon\">\n          <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n            <path d=\"M3 3v18h18\"/>\n            <path d=\"m7 14 4-4 4 3 6-7\"/>\n            <path d=\"M16 6h5v5\"/>\n          </svg>\n        </div>\n        <h3>Digital Marketing &amp; Advertising</h3>\n        <p>\n          Digital strategy, search engine optimisation, social media\n          marketing, online advertising, brand visibility and lead\n          generation to help businesses strengthen their online presence.\n        </p>\n      </article>\n\n      <!-- SERVICE 2 -->\n      <article class=\"hs-card\">\n        <span class=\"hs-number\">02</span>\n        <div class=\"hs-icon\">\n          <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n            <rect x=\"3\" y=\"7\" width=\"18\" height=\"13\" rx=\"2\"/>\n            <path d=\"M8 7V4h8v3\"/>\n            <path d=\"M3 12h18\"/>\n            <path d=\"M10 12v2h4v-2\"/>\n          </svg>\n        </div>\n        <h3>Business Management Consultancy</h3>\n        <p>\n          Business planning support, process improvement, operational\n          efficiency, business development and digital transformation\n          guidance to help organisations work towards their objectives.\n        </p>\n      </article>\n\n      <!-- SERVICE 3 -->\n      <article class=\"hs-card\">\n        <span class=\"hs-number\">03</span>\n        <div class=\"hs-icon\">\n          <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n            <rect x=\"3\" y=\"4\" width=\"18\" height=\"13\" rx=\"2\"/>\n            <path d=\"M8 21h8\"/>\n            <path d=\"M12 17v4\"/>\n            <path d=\"m8 10 2.5 2.5L16 7\"/>\n          </svg>\n        </div>\n        <h3>IT &amp; Digital Solutions</h3>\n        <p>\n          Website design and development, digital tools, IT support and\n          technology solutions tailored to business needs, helping\n          organisations make practical use of digital capabilities.\n        </p>\n      </article>\n\n      <!-- SERVICE 4 -->\n      <article class=\"hs-card\">\n        <span class=\"hs-number\">04</span>\n        <div class=\"hs-icon\">\n          <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n            <path d=\"M4 19.5A2.5 2.5 0 0 1 6.5 17H20\"/>\n            <path d=\"M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z\"/>\n            <path d=\"M8 7h8M8 11h7\"/>\n          </svg>\n        </div>\n        <h3>Professional Training</h3>\n        <p>\n          Relevant digital skills, business technology training and\n          professional development programmes, subject to the courses\n          offered and the requirements of participating organisations.\n        </p>\n      </article>\n\n    </div>\n  </div>\n\n  <!-- CONTACT CTA -->\n  <div class=\"hs-cta\">\n    <div class=\"hs-container\">\n      <div class=\"hs-cta-inner\">\n        <div class=\"hs-label\">Let&#8217;s Work Together</div>\n        <h2>Looking for the Right Business Solution?</h2>\n        <p>\n          Every business has different needs. Contact Haditech Pte Ltd\n          to discuss your requirements and explore a solution suited\n          to your business objectives.\n        </p>\n\n        <!-- Replace #contact with your actual contact page URL -->\n        <a class=\"hs-button\" href=\"#contact\">\n          Contact Us\n          <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n            <path d=\"M5 12h14\"/>\n            <path d=\"m12 5 7 7-7 7\"/>\n          </svg>\n        </a>\n      </div>\n    </div>\n  </div>\n\n</section>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>What We Do Our Services Practical business, digital and technology solutions designed around your organisation&#8217;s goals. Haditech Pte Ltd supports businesses in strengthening their digital presence, improving operations and exploring new opportunities. Our Expertise Solutions to Support Your Business Growth We take a business-focused approach to identifying relevant services that align with your requirements, priorities [&hellip;]</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-13",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages/13",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/comments?post=13"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 2,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages/13/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 21,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages/13/revisions/21"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/media?parent=13"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "date": "2026-10-10T13:26:25",
+    "date_gmt": "2026-10-10T13:26:25",
+    "guid": {
+      "rendered": "http://haditechgroup.com/?page_id=2"
+    },
+    "modified": "2026-10-12T13:36:52",
+    "modified_gmt": "2026-10-12T13:36:52",
+    "slug": "sample-page",
+    "status": "publish",
+    "type": "page",
+    "link": "https://haditechgroup.com/sample-page/",
+    "title": {
+      "rendered": "About us."
+    },
+    "content": {
+      "rendered": "\n<section class=\"haditech-about\">\n  <style>\n    .haditech-about {\n      --ha-navy: #10243a;\n      --ha-blue: #174b72;\n      --ha-teal: #16a6a1;\n      --ha-light: #f3f7fa;\n      --ha-text: #526174;\n      font-family: Arial, Helvetica, sans-serif;\n      color: var(--ha-navy);\n      background: #ffffff;\n      overflow: hidden;\n      width: 100%;\n      box-sizing: border-box;\n    }\n\n    .haditech-about *,\n    .haditech-about *::before,\n    .haditech-about *::after {\n      box-sizing: border-box;\n    }\n\n    .haditech-about .ha-container {\n      max-width: 1160px;\n      width: 100%;\n      margin: 0 auto;\n      padding: 75px 24px;\n    }\n\n    .haditech-about .ha-hero {\n      background: linear-gradient(135deg, #10243a 0%, #174b72 100%);\n      color: #ffffff;\n      position: relative;\n      isolation: isolate;\n    }\n\n    .haditech-about .ha-hero::before {\n      content: \"\";\n      position: absolute;\n      z-index: -1;\n      width: 360px;\n      height: 360px;\n      right: -100px;\n      top: -150px;\n      border: 1px solid rgba(255,255,255,.15);\n      border-radius: 50%;\n      box-shadow:\n        0 0 0 35px rgba(255,255,255,.035),\n        0 0 0 75px rgba(255,255,255,.025);\n    }\n\n    .haditech-about .ha-hero-inner {\n      max-width: 1160px;\n      margin: auto;\n      padding: 90px 24px 85px;\n    }\n\n    .haditech-about .ha-eyebrow {\n      display: inline-block;\n      color: var(--ha-teal);\n      font-size: 12px;\n      font-weight: 700;\n      letter-spacing: 2.5px;\n      text-transform: uppercase;\n      margin-bottom: 20px;\n    }\n\n    .haditech-about .ha-hero h1 {\n      font-size: clamp(34px, 5vw, 54px);\n      line-height: 1.15;\n      letter-spacing: -1.5px;\n      color: #ffffff;\n      margin: 0 0 18px;\n      font-weight: 800;\n    }\n\n    .haditech-about .ha-hero h1 span {\n      color: #5ce0d4;\n    }\n\n    .haditech-about .ha-hero h2 {\n      font-size: clamp(18px, 2.5vw, 25px);\n      line-height: 1.5;\n      color: #dceaf5;\n      font-weight: 500;\n      margin: 0 0 22px;\n    }\n\n    .haditech-about .ha-hero p {\n      max-width: 740px;\n      color: #d2dfeb;\n      font-size: 16px;\n      line-height: 1.9;\n      margin: 0;\n    }\n\n    .haditech-about .ha-section-label {\n      display: flex;\n      align-items: center;\n      gap: 12px;\n      margin-bottom: 17px;\n      color: var(--ha-teal);\n      font-size: 12px;\n      font-weight: 700;\n      letter-spacing: 2px;\n      text-transform: uppercase;\n    }\n\n    .haditech-about .ha-section-label::before {\n      content: \"\";\n      width: 32px;\n      height: 2px;\n      background: var(--ha-teal);\n      flex-shrink: 0;\n    }\n\n    .haditech-about h2 {\n      font-size: clamp(27px, 3.5vw, 38px);\n      line-height: 1.25;\n      letter-spacing: -.7px;\n      color: var(--ha-navy);\n      margin: 0 0 20px;\n      font-weight: 750;\n    }\n\n    .haditech-about p {\n      font-size: 15px;\n      line-height: 1.9;\n      color: var(--ha-text);\n      margin: 0 0 16px;\n    }\n\n    .haditech-about .ha-intro {\n      background: #ffffff;\n    }\n\n    .haditech-about .ha-intro-grid {\n      display: grid;\n      grid-template-columns: 1fr 1fr;\n      gap: 60px;\n      align-items: start;\n    }\n\n    .haditech-about .ha-intro-highlight {\n      background: var(--ha-light);\n      padding: 32px;\n      border-radius: 12px;\n      border-left: 4px solid var(--ha-teal);\n    }\n\n    .haditech-about .ha-intro-highlight p:last-child {\n      margin-bottom: 0;\n    }\n\n    .haditech-about .ha-mvv {\n      background: var(--ha-light);\n    }\n\n    .haditech-about .ha-heading-center {\n      text-align: center;\n      max-width: 720px;\n      margin: 0 auto 42px;\n    }\n\n    .haditech-about .ha-heading-center .ha-section-label {\n      justify-content: center;\n    }\n\n    .haditech-about .ha-cards {\n      display: grid;\n      grid-template-columns: repeat(3, minmax(0, 1fr));\n      gap: 24px;\n    }\n\n    .haditech-about .ha-card {\n      background: #ffffff;\n      padding: 32px 27px;\n      border: 1px solid #e5edf3;\n      border-radius: 12px;\n      transition: transform .25s ease, box-shadow .25s ease;\n      min-width: 0;\n    }\n\n    .haditech-about .ha-card:hover {\n      transform: translateY(-5px);\n      box-shadow: 0 14px 35px rgba(16,36,58,.09);\n    }\n\n    .haditech-about .ha-icon {\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      width: 54px;\n      height: 54px;\n      border-radius: 12px;\n      background: #e3f8f5;\n      color: #087e7b;\n      margin-bottom: 23px;\n    }\n\n    .haditech-about .ha-icon svg {\n      width: 27px;\n      height: 27px;\n      stroke: currentColor;\n      fill: none;\n      stroke-width: 1.8;\n      stroke-linecap: round;\n      stroke-linejoin: round;\n    }\n\n    .haditech-about .ha-card h3 {\n      color: var(--ha-navy);\n      font-size: 21px;\n      margin: 0 0 13px;\n      line-height: 1.4;\n    }\n\n    .haditech-about .ha-card p {\n      margin: 0;\n      font-size: 14px;\n    }\n\n    .haditech-about .ha-values {\n      background: #ffffff;\n    }\n\n    .haditech-about .ha-values-layout {\n      display: grid;\n      grid-template-columns: .85fr 1.15fr;\n      gap: 65px;\n      align-items: start;\n    }\n\n    .haditech-about .ha-values-intro {\n      position: sticky;\n      top: 30px;\n    }\n\n    .haditech-about .ha-values-list {\n      display: grid;\n      gap: 14px;\n    }\n\n    .haditech-about .ha-value-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 18px;\n      padding: 23px;\n      border: 1px solid #e5edf3;\n      border-radius: 10px;\n      background: #ffffff;\n    }\n\n    .haditech-about .ha-check {\n      display: flex;\n      flex-shrink: 0;\n      align-items: center;\n      justify-content: center;\n      width: 35px;\n      height: 35px;\n      border-radius: 50%;\n      background: #e3f8f5;\n      color: #087e7b;\n      font-size: 18px;\n      font-weight: bold;\n    }\n\n    .haditech-about .ha-value-item h3 {\n      font-size: 17px;\n      margin: 2px 0 7px;\n      color: var(--ha-navy);\n    }\n\n    .haditech-about .ha-value-item p {\n      font-size: 14px;\n      margin: 0;\n    }\n\n    .haditech-about .ha-approach {\n      background: #10243a;\n    }\n\n    .haditech-about .ha-approach-inner {\n      max-width: 850px;\n      margin: 0 auto;\n      text-align: center;\n    }\n\n    .haditech-about .ha-approach h2 {\n      color: #ffffff;\n    }\n\n    .haditech-about .ha-approach p {\n      color: #cbd9e5;\n      font-size: 16px;\n    }\n\n    .haditech-about .ha-approach .ha-section-label {\n      justify-content: center;\n    }\n\n    .haditech-about .ha-bottom-line {\n      width: 65px;\n      height: 3px;\n      margin: 28px auto 0;\n      border-radius: 5px;\n      background: var(--ha-teal);\n    }\n\n    @media (max-width: 800px) {\n      .haditech-about .ha-container {\n        padding: 55px 22px;\n      }\n\n      .haditech-about .ha-hero-inner {\n        padding: 70px 22px;\n      }\n\n      .haditech-about .ha-intro-grid,\n      .haditech-about .ha-values-layout {\n        grid-template-columns: 1fr;\n        gap: 30px;\n      }\n\n      .haditech-about .ha-cards {\n        grid-template-columns: 1fr;\n        gap: 18px;\n      }\n\n      .haditech-about .ha-card {\n        padding: 27px;\n      }\n\n      .haditech-about .ha-values-intro {\n        position: static;\n      }\n    }\n\n    @media (max-width: 480px) {\n      .haditech-about .ha-container {\n        padding: 43px 18px;\n      }\n\n      .haditech-about .ha-hero-inner {\n        padding: 58px 18px;\n      }\n\n      .haditech-about .ha-hero h1 {\n        letter-spacing: -.7px;\n      }\n\n      .haditech-about .ha-intro-highlight {\n        padding: 23px;\n      }\n\n      .haditech-about .ha-value-item {\n        padding: 18px;\n        gap: 13px;\n      }\n\n      .haditech-about .ha-card h3 {\n        font-size: 19px;\n      }\n    }\n\n    @media (prefers-reduced-motion: reduce) {\n      .haditech-about .ha-card {\n        transition: none;\n      }\n    }\n  </style>\n\n  <!-- HERO -->\n  <div class=\"ha-hero\">\n    <div class=\"ha-hero-inner\">\n      <span class=\"ha-eyebrow\">About Haditech</span>\n      <h1>Haditech <span>Pte Ltd</span></h1>\n      <h2>Supporting Businesses Through Technology and Strategy</h2>\n      <p>\n        Helping businesses navigate changing market demands through\n        digital marketing, business management consultancy and IT solutions.\n        We combine digital capabilities with business-focused thinking to\n        support sustainable growth and smarter decisions.\n      </p>\n    </div>\n  </div>\n\n  <!-- INTRODUCTION -->\n  <div class=\"ha-intro\">\n    <div class=\"ha-container\">\n      <div class=\"ha-intro-grid\">\n        <div>\n          <div class=\"ha-section-label\">Who We Are</div>\n          <h2>Practical Solutions. Meaningful Business Progress.</h2>\n          <p>\n            Haditech Pte Ltd focuses on helping businesses navigate changing\n            market demands through digital marketing, business management\n            consultancy and IT solutions.\n          </p>\n          <p>\n            We recognise that every organisation has different goals,\n            challenges and priorities. Our approach begins with understanding\n            these needs and identifying practical solutions that align with\n            each client&#8217;s business objectives.\n          </p>\n        </div>\n\n        <div class=\"ha-intro-highlight\">\n          <div class=\"ha-section-label\">Our Perspective</div>\n          <h2>Technology With a Business Purpose</h2>\n          <p>\n            By bringing together digital capabilities and business-focused\n            thinking, we aim to help organisations improve their market\n            presence, strengthen internal processes and make informed\n            decisions about technology.\n          </p>\n        </div>\n      </div>\n    </div>\n  </div>\n\n  <!-- MISSION AND VISION -->\n  <div class=\"ha-mvv\">\n    <div class=\"ha-container\">\n      <div class=\"ha-heading-center\">\n        <div class=\"ha-section-label\">Our Purpose</div>\n        <h2>Driven by Growth and Long-Term Value</h2>\n        <p>\n          We focus on practical solutions that help businesses respond to\n          challenges, improve their capabilities and pursue new opportunities.\n        </p>\n      </div>\n\n      <div class=\"ha-cards\">\n        <div class=\"ha-card\">\n          <div class=\"ha-icon\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n              <path d=\"M12 3v18M3 12h18\"/>\n              <path d=\"m5 5 14 14M19 5 5 19\"/>\n            </svg>\n          </div>\n          <h3>Our Mission</h3>\n          <p>\n            To provide practical business and digital solutions that support\n            our clients&#8217; growth, operational efficiency and long-term development.\n          </p>\n        </div>\n\n        <div class=\"ha-card\">\n          <div class=\"ha-icon\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n              <path d=\"M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z\"/>\n              <circle cx=\"12\" cy=\"12\" r=\"3\"/>\n            </svg>\n          </div>\n          <h3>Our Vision</h3>\n          <p>\n            To be a trusted business partner for organisations seeking to\n            improve their operations, strengthen their digital presence and\n            embrace new business opportunities.\n          </p>\n        </div>\n\n        <div class=\"ha-card\">\n          <div class=\"ha-icon\">\n            <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n              <path d=\"m12 3 8 4v5c0 5-3.5 7.8-8 9-4.5-1.2-8-4-8-9V7l8-4Z\"/>\n              <path d=\"m8.5 12 2.3 2.3 4.8-4.8\"/>\n            </svg>\n          </div>\n          <h3>Our Values</h3>\n          <p>\n            Client focus, innovation, integrity and continuous improvement\n            guide our approach to building professional relationships and\n            delivering relevant solutions.\n          </p>\n        </div>\n      </div>\n    </div>\n  </div>\n\n  <!-- OUR VALUES -->\n  <div class=\"ha-values\">\n    <div class=\"ha-container\">\n      <div class=\"ha-values-layout\">\n        <div class=\"ha-values-intro\">\n          <div class=\"ha-section-label\">What Guides Us</div>\n          <h2>The Principles Behind Our Work</h2>\n          <p>\n            Our values shape how we understand business needs, evaluate\n            opportunities and work towards practical, lasting improvements.\n          </p>\n        </div>\n\n        <div class=\"ha-values-list\">\n          <div class=\"ha-value-item\">\n            <div class=\"ha-check\">✓</div>\n            <div>\n              <h3>Client Focus</h3>\n              <p>\n                Understanding business requirements before recommending\n                solutions that align with each client&#8217;s objectives.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"ha-value-item\">\n            <div class=\"ha-check\">✓</div>\n            <div>\n              <h3>Innovation</h3>\n              <p>\n                Exploring relevant digital tools, methods and opportunities\n                that can support business development.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"ha-value-item\">\n            <div class=\"ha-check\">✓</div>\n            <div>\n              <h3>Integrity</h3>\n              <p>\n                Maintaining clear communication, professional conduct and\n                transparent working relationships.\n              </p>\n            </div>\n          </div>\n\n          <div class=\"ha-value-item\">\n            <div class=\"ha-check\">✓</div>\n            <div>\n              <h3>Continuous Improvement</h3>\n              <p>\n                Encouraging practical improvements in business processes,\n                operational efficiency and digital capabilities.\n              </p>\n            </div>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n\n  <!-- OUR APPROACH -->\n  <div class=\"ha-approach\">\n    <div class=\"ha-container\">\n      <div class=\"ha-approach-inner\">\n        <div class=\"ha-section-label\">Our Approach</div>\n        <h2>Understanding First. Solutions That Fit.</h2>\n        <p>\n          We work towards understanding each client&#8217;s objectives, identifying\n          relevant opportunities and recommending appropriate solutions\n          based on their requirements, priorities and resources.\n        </p>\n        <p>\n          Our aim is to help organisations make considered decisions about\n          technology and business improvement, with solutions that reflect\n          their individual needs and long-term goals.\n        </p>\n        <div class=\"ha-bottom-line\"></div>\n      </div>\n    </div>\n  </div>\n</section>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>About Haditech Haditech Pte Ltd Supporting Businesses Through Technology and Strategy Helping businesses navigate changing market demands through digital marketing, business management consultancy and IT solutions. We combine digital capabilities with business-focused thinking to support sustainable growth and smarter decisions. Who We Are Practical Solutions. Meaningful Business Progress. Haditech Pte Ltd focuses on helping businesses [&hellip;]</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "open",
+    "template": "",
+    "meta": {
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-2",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages/2",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/comments?post=2"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 2,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages/2/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 31,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/pages/2/revisions/31"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/media?parent=2"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]

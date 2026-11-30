@@ -1,0 +1,158 @@
+[
+  {
+    "id": 10,
+    "date": "2026-10-10T13:56:34",
+    "date_gmt": "2026-10-10T13:56:34",
+    "guid": {
+      "rendered": "http://haditechgroup.com/wp-content/uploads/2026/10/Gemini_Generated_Image_c78h8wc78h8wc78h.png"
+    },
+    "modified": "2026-10-10T13:56:34",
+    "modified_gmt": "2026-10-10T13:56:34",
+    "slug": "gemini_generated_image_c78h8wc78h8wc78h",
+    "status": "inherit",
+    "type": "attachment",
+    "link": "https://haditechgroup.com/gemini_generated_image_c78h8wc78h8wc78h/",
+    "title": {
+      "rendered": "Gemini_Generated_Image_c78h8wc78h8wc78h"
+    },
+    "author": 1,
+    "featured_media": 0,
+    "comment_status": "open",
+    "ping_status": "closed",
+    "template": "",
+    "meta": [],
+    "class_list": [
+      "post-10",
+      "attachment",
+      "type-attachment",
+      "status-inherit",
+      "hentry"
+    ],
+    "description": {
+      "rendered": "<p class=\"attachment\"><a href='https://haditechgroup.com/wp-content/uploads/2026/10/Gemini_Generated_Image_c78h8wc78h8wc78h-scaled.png'><img loading=\"lazy\" decoding=\"async\" width=\"300\" height=\"99\" src=\"https://haditechgroup.com/wp-content/uploads/2026/10/Gemini_Generated_Image_c78h8wc78h8wc78h-300x99.png\" class=\"attachment-medium size-medium\" alt=\"\" srcset=\"https://haditechgroup.com/wp-content/uploads/2026/10/Gemini_Generated_Image_c78h8wc78h8wc78h-300x99.png 300w, https://haditechgroup.com/wp-content/uploads/2026/10/Gemini_Generated_Image_c78h8wc78h8wc78h-1024x338.png 1024w, https://haditechgroup.com/wp-content/uploads/2026/10/Gemini_Generated_Image_c78h8wc78h8wc78h-768x254.png 768w, https://haditechgroup.com/wp-content/uploads/2026/10/Gemini_Generated_Image_c78h8wc78h8wc78h-1536x507.png 1536w, https://haditechgroup.com/wp-content/uploads/2026/10/Gemini_Generated_Image_c78h8wc78h8wc78h-2048x677.png 2048w\" sizes=\"auto, (max-width: 300px) 100vw, 300px\" /></a></p>\n"
+    },
+    "caption": {
+      "rendered": ""
+    },
+    "alt_text": "",
+    "media_type": "image",
+    "mime_type": "image/png",
+    "media_details": {
+      "width": 2560,
+      "height": 846,
+      "file": "2026/10/Gemini_Generated_Image_c78h8wc78h8wc78h-scaled.png",
+      "filesize": 1584386,
+      "sizes": {
+        "medium": {
+          "file": "Gemini_Generated_Image_c78h8wc78h8wc78h-300x99.png",
+          "width": 300,
+          "height": 99,
+          "filesize": 28823,
+          "mime_type": "image/png",
+          "source_url": "https://haditechgroup.com/wp-content/uploads/2026/10/Gemini_Generated_Image_c78h8wc78h8wc78h-300x99.png"
+        },
+        "large": {
+          "file": "Gemini_Generated_Image_c78h8wc78h8wc78h-1024x338.png",
+          "width": 1024,
+          "height": 338,
+          "filesize": 269596,
+          "mime_type": "image/png",
+          "source_url": "https://haditechgroup.com/wp-content/uploads/2026/10/Gemini_Generated_Image_c78h8wc78h8wc78h-1024x338.png"
+        },
+        "thumbnail": {
+          "file": "Gemini_Generated_Image_c78h8wc78h8wc78h-150x150.png",
+          "width": 150,
+          "height": 150,
+          "filesize": 18710,
+          "mime_type": "image/png",
+          "source_url": "https://haditechgroup.com/wp-content/uploads/2026/10/Gemini_Generated_Image_c78h8wc78h8wc78h-150x150.png"
+        },
+        "medium_large": {
+          "file": "Gemini_Generated_Image_c78h8wc78h8wc78h-768x254.png",
+          "width": 768,
+          "height": 254,
+          "filesize": 156706,
+          "mime_type": "image/png",
+          "source_url": "https://haditechgroup.com/wp-content/uploads/2026/10/Gemini_Generated_Image_c78h8wc78h8wc78h-768x254.png"
+        },
+        "1536x1536": {
+          "file": "Gemini_Generated_Image_c78h8wc78h8wc78h-1536x507.png",
+          "width": 1536,
+          "height": 507,
+          "filesize": 582223,
+          "mime_type": "image/png",
+          "source_url": "https://haditechgroup.com/wp-content/uploads/2026/10/Gemini_Generated_Image_c78h8wc78h8wc78h-1536x507.png"
+        },
+        "2048x2048": {
+          "file": "Gemini_Generated_Image_c78h8wc78h8wc78h-2048x677.png",
+          "width": 2048,
+          "height": 677,
+          "filesize": 1027102,
+          "mime_type": "image/png",
+          "source_url": "https://haditechgroup.com/wp-content/uploads/2026/10/Gemini_Generated_Image_c78h8wc78h8wc78h-2048x677.png"
+        },
+        "full": {
+          "file": "Gemini_Generated_Image_c78h8wc78h8wc78h-scaled.png",
+          "width": 2560,
+          "height": 846,
+          "mime_type": "image/png",
+          "source_url": "https://haditechgroup.com/wp-content/uploads/2026/10/Gemini_Generated_Image_c78h8wc78h8wc78h-scaled.png"
+        }
+      },
+      "image_meta": {
+        "aperture": "0",
+        "credit": "",
+        "camera": "",
+        "caption": "",
+        "created_timestamp": "0",
+        "copyright": "",
+        "focal_length": "0",
+        "iso": "0",
+        "shutter_speed": "0",
+        "title": "",
+        "orientation": "0",
+        "keywords": [],
+        "alt": ""
+      },
+      "original_image": "Gemini_Generated_Image_c78h8wc78h8wc78h.png"
+    },
+    "post": null,
+    "source_url": "https://haditechgroup.com/wp-content/uploads/2026/10/Gemini_Generated_Image_c78h8wc78h8wc78h-scaled.png",
+    "filename": "Gemini_Generated_Image_c78h8wc78h8wc78h.png",
+    "filesize": 1584386,
+    "_links": {
+      "self": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/media/10",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/media"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/types/attachment"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://haditechgroup.com/wp-json/wp/v2/comments?post=10"
+        }
+      ]
+    }
+  }
+]

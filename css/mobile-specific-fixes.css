@@ -1,0 +1,31 @@
+/* ==========================================================================
+   MOBILE-ONLY CORRECTIONS
+   Loaded last on index.html and industries.html only.
+   Desktop layout is unchanged.
+   ========================================================================== */
+
+@media (max-width: 768px) {
+  /* 1. Homepage hero: hide only the description and the two arrow buttons.
+        Images, heading, CTA buttons and pagination dots remain visible. */
+  .hero-carousel-desc,
+  .hero-carousel-arrow {
+    display: none !important;
+  }
+
+  /* 2. Industries page: show the complete Singapore market image without
+        cropping or stretching. The source image is 1200 x 926. */
+  .split-image-frame[style*="aspect-ratio:4/3"] {
+    min-height: 0 !important;
+    height: auto !important;
+    aspect-ratio: 1200 / 926 !important;
+  }
+
+  .split-image-frame[style*="aspect-ratio:4/3"] img {
+    position: static !important;
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+    display: block !important;
+  }
+}

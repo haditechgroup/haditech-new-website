@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "name": "admin",
+    "url": "http://haditechgroup.com",
+    "description": "",
+    "link": "https://haditechgroup.com/author/admin/",
+    "slug": "admin",
+    "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/f385d8f6db5df794d01b996cddf182168e245b19c151cef525882d98a4ba5277?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/f385d8f6db5df794d01b996cddf182168e245b19c151cef525882d98a4ba5277?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/f385d8f6db5df794d01b996cddf182168e245b19c151cef525882d98a4ba5277?s=96&d=mm&r=g"
+    },
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/users/1",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://haditechgroup.com/wp-json/wp/v2/users"
+        }
+      ]
+    }
+  }
+]
