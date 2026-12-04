@@ -773,8 +773,8 @@
 .stat-card-num {
   font-family: var(--font-sans);
   font-variant-numeric: tabular-nums;
-  font-size: 2.5rem;
-  font-weight: 800;
+  font-size: 1.65rem;
+  font-weight: 700;
   color: var(--color-primary);
   line-height: 1.1;
   margin-bottom: 10px;
@@ -1590,8 +1590,8 @@
 
 .who-stat-num {
   font-family: var(--font-sans);
-  font-size: 1.35rem;
-  font-weight: 800;
+  font-size: 1.08rem;
+  font-weight: 700;
   color: var(--color-deep-navy);
   line-height: 1.1;
 }
@@ -2710,4 +2710,110 @@
   background: rgba(255, 255, 255, 0.10);
   border-color: rgba(255, 255, 255, 0.20);
   transform: none;
+}
+
+
+/* REGULATORY DISCLAIMER & FOOTER NOTICE */
+.regulatory-disclaimer-section {
+  padding: 40px 0;
+  background: #F8FAFC;
+  border-top: 1px solid #E2E8F0;
+}
+
+.regulatory-disclaimer-box {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px 28px;
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-left: 4px solid #155EEF;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(11, 27, 69, 0.04);
+}
+
+.regulatory-disclaimer-box h3 {
+  font-family: var(--font-serif, Georgia, serif);
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #0B1B45;
+  margin: 0 0 10px;
+}
+
+.regulatory-disclaimer-box p {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: #334155;
+  margin: 0 0 8px;
+}
+
+.regulatory-disclaimer-box p:last-child {
+  margin-bottom: 0;
+}
+
+.courses-compliance-note {
+  max-width: 960px;
+  margin: 0 auto 20px;
+  padding: 18px 22px;
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-left: 4px solid #155EEF;
+  border-radius: 10px;
+  font-size: 0.87rem;
+  line-height: 1.62;
+  color: #334155;
+  text-align: left;
+  box-shadow: 0 3px 12px rgba(11, 27, 69, 0.04);
+}
+
+.courses-compliance-note p {
+  margin: 0 0 8px;
+}
+
+.courses-compliance-note p:last-child {
+  margin-bottom: 0;
+}
+
+.courses-compliance-divider {
+  border: 0;
+  border-top: 1px solid #E2E8F0;
+  margin: 12px 0;
+}
+
+.modal-provider-note {
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: #475569;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-left: 3px solid #155EEF;
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin-bottom: 18px;
+}
+
+.footer-disclaimer {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 18px 0;
+  font-size: 0.8rem;
+  line-height: 1.62;
+  color: #CBD5E1;
+}
+
+.footer-disclaimer strong {
+  color: #93C5FD;
+  font-weight: 700;
+}
+
+.footer-disclaimer a {
+  color: #93C5FD !important;
+  text-decoration: underline !important;
+}
+
+@media (max-width: 768px) {
+  .regulatory-disclaimer-box {
+    padding: 18px 18px;
+  }
+  .courses-compliance-note {
+    padding: 14px 16px;
+  }
 }

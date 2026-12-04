@@ -3,7 +3,7 @@
 
   var POPUP_ID = 'consultationPopup';
   var WHATSAPP_NUMBER = '6597301013';
-  var MESSAGE = 'Hi Revathi, I would like to book a consultation regarding Academic Diploma Programmes or Singapore MOM Safety Courses. Please share more details.';
+  var MESSAGE = 'Hi Revathi, I would like to enquire about Academic Diploma Pathways or Partner-Delivered WSH Courses offered through partner institutions and training providers. Please share more details.';
   var SHOW_DELAY_MS = 3000;
 
   function initConsultationPopup() {

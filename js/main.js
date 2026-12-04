@@ -217,7 +217,7 @@ function initHeroSlideshow() {
 }
 
 /* ==========================================================================
-   3. COURSE FILTER TABS, SUB-CATEGORY FILTERS & SEARCH (47 Diplomas + 24 MOM = 71)
+   3. COURSE FILTER TABS, SUB-CATEGORY FILTERS & SEARCH (Listed Partner Programmes)
    ========================================================================== */
 function initCourseFilters() {
   const filterBtns = document.querySelectorAll('.course-filter-btn');
@@ -435,7 +435,7 @@ function initCourseModal() {
         if (duration) {
           const dChip = document.createElement('span');
           dChip.className = 'course-info-chip';
-          dChip.textContent = 'Duration: ' + duration;
+          dChip.textContent = 'Indicative Duration: ' + duration;
           factsEl.appendChild(dChip);
         }
         factsEl.style.display = duration ? 'flex' : 'none';
