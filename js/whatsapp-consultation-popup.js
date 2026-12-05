@@ -29,9 +29,10 @@
       popup.hidden = false;
       popup.setAttribute('aria-hidden', 'false');
 
-      window.requestAnimationFrame(function () {
-        popup.classList.add('is-visible');
-      });
+      // Force a reflow so the fade-in transition is applied reliably even
+      // when the page was loaded in a background tab.
+      void popup.offsetWidth;
+      popup.classList.add('is-visible');
     }
 
     function closePopup() {
