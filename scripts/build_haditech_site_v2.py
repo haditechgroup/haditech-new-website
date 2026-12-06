@@ -177,7 +177,7 @@ def footer():
         <div class="footer-col">
           <h4 class="footer-col-title">Singapore Office</h4>
           <div class="footer-contact-list">
-            <div class="footer-contact-entry"><span class="icon">{PIN_SVG}</span><div>5037 Ang Mo Kio Industrial Park 2, #01-391, Singapore 569540</div></div>
+            <div class="footer-contact-entry"><span class="icon">{PIN_SVG}</span><div>19 Madras Street, #01-01, Singapore 208415</div></div>
             <div class="footer-contact-entry"><span class="icon">{MAIL_SVG}</span><div><a href="mailto:haditechgroup@gmail.com" style="color:inherit;">haditechgroup@gmail.com</a></div></div>
             <div class="footer-contact-entry"><span class="icon">{PHONE_SVG}</span><div><a href="tel:+6597301013" class="tabular-nums" style="color:inherit;">+65 97301013</a></div></div>
             <div class="footer-contact-entry"><span class="icon">{CLOCK_SVG}</span><div>Mon &ndash; Fri &bull; 9:00 am &ndash; 6:00 pm (SGT)</div></div>
@@ -1299,7 +1299,7 @@ def build_contact():
               </div>
               <div>
                 <div class="contact-card-label">Singapore Office</div>
-                <div class="contact-card-value">5037 Ang Mo Kio Industrial Park 2, #01-391, Singapore 569540</div>
+                <div class="contact-card-value">19 Madras Street, #01-01, Singapore 208415</div>
                 <div class="contact-card-meta">{CLOCK_SVG} Operating Hours: Mon &ndash; Fri, 9:00 am &ndash; 6:00 pm (SGT)</div>
               </div>
             </div>

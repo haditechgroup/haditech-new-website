@@ -166,7 +166,7 @@ def get_footer():
           <div class="footer-contact-list">
             <div class="footer-contact-entry">
               <span class="icon">{ICONS['pin']}</span>
-              <div>5037 Ang Mo Kio Industrial Park 2, #01-391, Singapore 569540</div>
+              <div>19 Madras Street, #01-01, Singapore 208415</div>
             </div>
             <div class="footer-contact-entry">
               <span class="icon">{ICONS['mail']}</span>

@@ -172,7 +172,7 @@ def footer():
         <div class="footer-col">
           <h4 class="footer-col-title">Singapore Office</h4>
           <div class="footer-contact-list">
-            <div class="footer-contact-entry"><span class="icon">{PIN_SVG}</span><div>5037 Ang Mo Kio Industrial Park 2, #01-391, Singapore 569540</div></div>
+            <div class="footer-contact-entry"><span class="icon">{PIN_SVG}</span><div>19 Madras Street, #01-01, Singapore 208415</div></div>
             <div class="footer-contact-entry"><span class="icon">{MAIL_SVG}</span><div><a href="mailto:haditechgroup@gmail.com" style="color:inherit;">haditechgroup@gmail.com</a></div></div>
             <div class="footer-contact-entry"><span class="icon">{PHONE_SVG}</span><div><a href="tel:+6597301013" style="color:inherit;">+65 97301013</a></div></div>
             <div class="footer-contact-entry"><span class="icon">{CLOCK_SVG}</span><div>Mon &ndash; Fri &bull; 9 am &ndash; 6 pm SGT</div></div>
@@ -626,7 +626,7 @@ def build_contact():
             </div>
             <div>
               <div style="font-size:11px;font-weight:700;text-transform:uppercase;color:#64748B;letter-spacing:0.06em;margin-bottom:4px;">Singapore Office</div>
-              <div style="font-family:var(--font-serif);font-size:1.1rem;font-weight:700;color:var(--color-deep-navy);">5037 Ang Mo Kio Industrial Park 2, #01-391, Singapore 569540</div>
+              <div style="font-family:var(--font-serif);font-size:1.1rem;font-weight:700;color:var(--color-deep-navy);">19 Madras Street, #01-01, Singapore 208415</div>
               <div style="font-size:13px;color:var(--color-secondary-text);margin-top:4px;">
                 {CLOCK_SVG} Operating Hours: Mon &ndash; Fri, 9:00 am &ndash; 6:00 pm (SGT)
               </div>
