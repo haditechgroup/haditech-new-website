@@ -1,4 +1,4 @@
-/**
+﻿/**
  * HADITECH PTE LTD - SINGAPORE CORPORATE WEBSITE
  * Clean, lightweight vanilla JavaScript:
  * - Sticky navigation & mobile drawer + dropdown accessibility
@@ -415,7 +415,7 @@ function initCourseModal() {
       const skills = (card.getAttribute('data-skills') || '').split('|').filter(Boolean);
       const audience = card.getAttribute('data-audience') || '';
       const context = card.getAttribute('data-context') || '';
-      const waHref = card.getAttribute('data-wa') || 'https://wa.me/6597301013';
+      const waHref = card.getAttribute('data-wa') || 'https://wa.me/6594450028';
 
       if (imgWrapEl && imgEl) {
         if (img) {
@@ -549,13 +549,13 @@ function initContactForm() {
       'Message:\n' + message
     );
 
-    const waUrl = 'https://wa.me/6597301013?text=' + waText;
+    const waUrl = 'https://wa.me/6594450028?text=' + waText;
 
     if (statusMsg) {
       statusMsg.innerHTML =
         '<div style="padding:14px 16px;background:#EEF4FF;color:#0B1B45;border:1px solid #BFDBFE;border-radius:8px;margin-top:14px;font-size:0.9rem;line-height:1.5;">' +
         '<strong>Enquiry prepared for ' + name.replace(/</g, '&lt;') + '.</strong> ' +
-        'Opening WhatsApp to send directly to Haditech Singapore (<span class="tabular-nums">+65 97301013</span>). ' +
+        'Opening WhatsApp to send directly to Haditech Singapore (<span class="tabular-nums">+65 94450028</span>). ' +
         '<a href="' + waUrl + '" target="_blank" rel="noopener noreferrer" style="color:#2455D6;font-weight:700;text-decoration:underline;margin-left:4px;">Click here if WhatsApp did not open</a>.' +
         '</div>';
     }

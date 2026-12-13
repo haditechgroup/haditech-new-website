@@ -2,7 +2,7 @@
   'use strict';
 
   var POPUP_ID = 'consultationPopup';
-  var WHATSAPP_NUMBER = '6597301013';
+  var WHATSAPP_NUMBER = '6594450028';
   var MESSAGE = 'Hi Revathi, I would like to enquire about Diploma programmes or Singapore Workplace Safety and Health (WSH) Courses. Please share more details.';
   var SHOW_DELAY_MS = 3000;
 
