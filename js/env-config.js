@@ -9,8 +9,8 @@
  * All VITE_* variables are publicly visible in the browser bundle.
  */
 window.__HADITECH_ENV__ = window.__HADITECH_ENV__ || {
-  VITE_FACEBOOK_URL: '',
+  VITE_FACEBOOK_URL: 'https://www.facebook.com/share/1EHFDAEMDS/',
   VITE_LINKEDIN_URL: '',
-  VITE_INSTAGRAM_URL: '',
+  VITE_INSTAGRAM_URL: 'https://www.instagram.com/haditechgroup?evlk=MWhrejc4Z2hmaDN3Mg==',
   VITE_TIKTOK_URL: ''
 };

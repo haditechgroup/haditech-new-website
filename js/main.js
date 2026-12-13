@@ -609,18 +609,15 @@ function initFooterSocials() {
     link.removeAttribute('tabindex');
 
     if (/^https?:\/\//i.test(url)) {
+      link.hidden = false;
       link.setAttribute('href', url);
       link.setAttribute('target', '_blank');
       link.setAttribute('rel', 'noopener noreferrer');
       link.removeAttribute('title');
       link.removeAttribute('onclick');
     } else {
-      /* No URL configured yet – show icon at full opacity, link is non-navigating */
-      link.setAttribute('href', '#');
-      link.setAttribute('target', '_self');
-      link.removeAttribute('rel');
-      link.setAttribute('title', 'Coming soon');
-      link.setAttribute('onclick', 'return false;');
+      /* Hide social icons without a configured URL until added later */
+      link.hidden = true;
     }
   });
 }
